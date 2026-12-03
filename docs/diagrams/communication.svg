@@ -1,0 +1,90 @@
+<svg width="1031pt" height="360pt"
+ viewBox="0.00 0.00 1031.00 360.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 356)">
+<title>G</title>
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-356 1027,-356 1027,4 -4,4"/>
+<g id="node1" class="node">
+<title>P</title>
+<path fill="#e8f0fe" stroke="black" d="M71,-194C71,-194 12,-194 12,-194 6,-194 0,-188 0,-182 0,-182 0,-170 0,-170 0,-164 6,-158 12,-158 12,-158 71,-158 71,-158 77,-158 83,-164 83,-170 83,-170 83,-182 83,-182 83,-188 77,-194 71,-194"/>
+<text text-anchor="middle" x="41.5" y="-179.2" font-family="Helvetica,sans-Serif" font-size="11.00">«ator»</text>
+<text text-anchor="middle" x="41.5" y="-167.2" font-family="Helvetica,sans-Serif" font-size="11.00">Pesquisador</text>
+</g>
+<g id="node2" class="node">
+<title>C</title>
+<polygon fill="#fff8e1" stroke="black" points="402,-194 283,-194 283,-158 402,-158 402,-194"/>
+<text text-anchor="start" x="291" y="-174.2" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="11.00">:ReservaController</text>
+</g>
+<g id="edge1" class="edge">
+<title>P&#45;&gt;C</title>
+<path fill="none" stroke="black" d="M83.14,-176C131.79,-176 214.04,-176 272.67,-176"/>
+<polygon fill="black" stroke="black" points="272.96,-179.5 282.96,-176 272.96,-172.5 272.96,-179.5"/>
+<text text-anchor="middle" x="183" y="-179.6" font-family="Helvetica,sans-Serif" font-size="10.50">1: solicitarReserva()</text>
+</g>
+<g id="node3" class="node">
+<title>S</title>
+<polygon fill="#fff8e1" stroke="black" points="668,-194 562,-194 562,-158 668,-158 668,-194"/>
+<text text-anchor="start" x="570" y="-174.2" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="11.00">:ReservaService</text>
+</g>
+<g id="edge2" class="edge">
+<title>C&#45;&gt;S</title>
+<path fill="none" stroke="black" d="M402.19,-176C446.31,-176 506.62,-176 551.6,-176"/>
+<polygon fill="black" stroke="black" points="551.82,-179.5 561.82,-176 551.82,-172.5 551.82,-179.5"/>
+<text text-anchor="middle" x="482" y="-179.6" font-family="Helvetica,sans-Serif" font-size="10.50">2: reservar()</text>
+</g>
+<g id="node4" class="node">
+<title>T</title>
+<polygon fill="#fff8e1" stroke="black" points="999,-352 922,-352 922,-316 999,-316 999,-352"/>
+<text text-anchor="start" x="930" y="-332.2" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="11.00">:Telescopio</text>
+</g>
+<g id="edge3" class="edge">
+<title>S&#45;&gt;T</title>
+<path fill="none" stroke="black" d="M635.91,-194.17C655.02,-210.83 685.29,-235.23 715,-251 779.78,-285.37 861.61,-309.71 912.25,-322.8"/>
+<polygon fill="black" stroke="black" points="911.39,-326.19 921.95,-325.27 913.12,-319.41 911.39,-326.19"/>
+<text text-anchor="middle" x="783" y="-306.6" font-family="Helvetica,sans-Serif" font-size="10.50">2.1: estaDisponivel()</text>
+</g>
+<g id="node5" class="node">
+<title>CF</title>
+<polygon fill="#fff8e1" stroke="black" points="1014,-273 907,-273 907,-237 1014,-237 1014,-273"/>
+<text text-anchor="start" x="915" y="-253.2" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="11.00">:CatalogoFacade</text>
+</g>
+<g id="edge4" class="edge">
+<title>S&#45;&gt;CF</title>
+<path fill="none" stroke="black" d="M668.17,-188C729.58,-202.12 831.48,-225.56 897.04,-240.64"/>
+<polygon fill="black" stroke="black" points="896.31,-244.06 906.84,-242.89 897.88,-237.24 896.31,-244.06"/>
+<text text-anchor="middle" x="783" y="-232.6" font-family="Helvetica,sans-Serif" font-size="10.50">2.2: verificarVisibilidade()</text>
+</g>
+<g id="node6" class="node">
+<title>CL</title>
+<polygon fill="#fff8e1" stroke="black" points="1008,-194 913,-194 913,-158 1008,-158 1008,-194"/>
+<text text-anchor="start" x="921" y="-174.2" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="11.00">:ClimaAdapter</text>
+</g>
+<g id="edge5" class="edge">
+<title>S&#45;&gt;CL</title>
+<path fill="none" stroke="black" d="M668.17,-176C731.41,-176 837.6,-176 902.81,-176"/>
+<polygon fill="black" stroke="black" points="902.91,-179.5 912.91,-176 902.91,-172.5 902.91,-179.5"/>
+<text text-anchor="middle" x="783" y="-179.6" font-family="Helvetica,sans-Serif" font-size="10.50">2.3: obterPrevisao()</text>
+</g>
+<g id="node7" class="node">
+<title>R</title>
+<polygon fill="#fff8e1" stroke="black" points="1023,-115 898,-115 898,-79 1023,-79 1023,-115"/>
+<text text-anchor="start" x="906" y="-95.2" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="11.00">:ReservaRepository</text>
+</g>
+<g id="edge6" class="edge">
+<title>S&#45;&gt;R</title>
+<path fill="none" stroke="black" d="M668.17,-164C726.81,-150.51 822.38,-128.54 887.96,-113.45"/>
+<polygon fill="black" stroke="black" points="888.86,-116.84 897.82,-111.19 887.29,-110.02 888.86,-116.84"/>
+<text text-anchor="middle" x="783" y="-155.6" font-family="Helvetica,sans-Serif" font-size="10.50">2.4: salvar()</text>
+</g>
+<g id="node8" class="node">
+<title>N</title>
+<polygon fill="#fff8e1" stroke="black" points="1000.5,-36 920.5,-36 920.5,0 1000.5,0 1000.5,-36"/>
+<text text-anchor="start" x="928.5" y="-16.2" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="11.00">:Notificador</text>
+</g>
+<g id="edge7" class="edge">
+<title>S&#45;&gt;N</title>
+<path fill="none" stroke="black" d="M635.49,-157.86C654.54,-140.95 684.97,-115.98 715,-100 778.91,-65.98 859.65,-42.22 910.45,-29.33"/>
+<polygon fill="black" stroke="black" points="911.34,-32.72 920.19,-26.9 909.64,-25.92 911.34,-32.72"/>
+<text text-anchor="middle" x="783" y="-103.6" font-family="Helvetica,sans-Serif" font-size="10.50">2.5: enviar()</text>
+</g>
+</g>
+</svg>

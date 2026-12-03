@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="AstroReserva: UML case study with theory, diagrams and runnable code.">
+<title>AstroReserva</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top">AstroReserva</a>
+    <nav class="nav" aria-label="Seções">
+      <a href="#overview">Visão geral</a>
+      <a href="#fundamentals">Fundamentos</a>
+      <a href="#requirements">Requisitos</a>
+      <a href="#use-cases">Casos de uso</a>
+      <a href="#structure">Estrutura</a>
+      <a href="#behavior">Comportamento</a>
+      <a href="#interaction">Interação</a>
+      <a href="#design">Projeto</a>
+      <a href="#patterns">Padrões</a>
+      <a href="#traceability">Rastreabilidade</a>
+    </nav>
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar tema claro e escuro">Tema</button>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>AstroReserva</h1>
+      <p>Um sistema de reserva de telescópios para um observatório, modelado em UML do início ao fim. Cada seção traz a teoria, o diagrama e um código que roda aqui na página.</p>
+      <div class="chips"><span class="chip">15 diagramas UML</span><span class="chip">código JavaScript executável</span><span class="chip">9 testes automáticos</span></div>
+    </div>
+    <svg class="pleiades" viewBox="0 0 190 150" role="img" aria-label="Estrelas do aglomerado das Plêiades">
+      <g fill="var(--accent)">
+        <circle cx="52" cy="40" r="6"/><circle cx="96" cy="26" r="4.5"/><circle cx="128" cy="58" r="7"/>
+        <circle cx="84" cy="82" r="5"/><circle cx="40" cy="96" r="3.5"/><circle cx="144" cy="112" r="4"/><circle cx="106" cy="120" r="3"/>
+      </g>
+      <g stroke="var(--line)" stroke-width="1" fill="none"><path d="M52 40 96 26 128 58 84 82 40 96M128 58 144 112 106 120 84 82"/></g>
+      <text x="6" y="144" font-size="11" fill="var(--muted)" font-family="IBM Plex Mono, monospace">M45 · Plêiades</text>
+    </svg>
+  </div>
+</div>
+
+<main class="wrap">
+
+<section id="overview">
+  <p class="eyebrow">Ponto de partida</p>
+  <h2>O sistema e como usar esta página</h2>
+  <p>O <strong>AstroReserva</strong> controla o uso dos telescópios de um observatório. <strong>Pesquisadores</strong> reservam um telescópio, num período, para observar um objeto celeste. <strong>Visitantes</strong> participam de sessões públicas. <strong>Técnicos</strong> registram manutenções e <strong>administradores</strong> mantêm os cadastros. Dois sistemas externos participam: um <strong>serviço de clima</strong> e um <strong>catálogo astronômico</strong>.</p>
+  <p>A modelagem segue a ordem do guia de estudo: fundamentos, requisitos, casos de uso, estrutura, comportamento, interação, projeto, padrões e rastreabilidade.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Seção</th><th>Assunto</th><th>Diagramas</th></tr></thead>
+    <tbody>
+      <tr><td>Fundamentos</td><td>Modelos, análise e projeto, orientação a objetos</td><td>código das classes</td></tr>
+      <tr><td>Requisitos</td><td>RF, RNF e regras de domínio</td><td>tabela de cobertura</td></tr>
+      <tr><td>Casos de uso</td><td>Atores, include, extend, generalização</td><td>casos de uso</td></tr>
+      <tr><td>Estrutura</td><td>Classes, objetos, pacotes</td><td>classes, pacotes</td></tr>
+      <tr><td>Comportamento</td><td>Fluxo do processo e ciclo de vida</td><td>atividades, estados</td></tr>
+      <tr><td>Interação</td><td>Mensagens entre objetos</td><td>sequência, comunicação</td></tr>
+      <tr><td>Projeto</td><td>Da análise ao software construível</td><td>classes de projeto, componentes, implantação</td></tr>
+      <tr><td>Padrões</td><td>GRASP, SOLID, GoF</td><td>um diagrama por padrão</td></tr>
+      <tr><td>Rastreabilidade</td><td>Requisito até o teste</td><td>matriz executável</td></tr>
+    </tbody></table></div>
+  <div class="note">
+    <p><strong>Como usar.</strong> Leia a teoria, olhe o diagrama e clique em <strong>Executar</strong> no bloco de código logo abaixo. O código mostrado é o mesmo que roda. Nos diagramas largos, use <strong>Tamanho real</strong> e role para os lados. Cada bloco guarda só o que a seção precisa, e os blocos seguintes reaproveitam as classes dos anteriores.</p>
+    <p>O código está em JavaScript porque roda direto no navegador, sem instalar nada. O modelo UML não depende de linguagem: as mesmas classes podem ser escritas em Python, Java ou PHP.</p>
+  </div>
+
+  <h3>Glossário dos nomes no código</h3>
+  <p>O código está em inglês, seguindo as boas práticas. Os diagramas desta página ainda usam os nomes em português do modelo de análise. A tabela liga os dois.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Modelo (diagramas)</th><th>Código</th><th>Modelo (diagramas)</th><th>Código</th></tr></thead>
+    <tbody>
+      <tr><td>Telescopio</td><td class="mono">Telescope</td><td>ReservaService</td><td class="mono">BookingService</td></tr>
+      <tr><td>Refletor / Refrator</td><td class="mono">Reflector / Refractor</td><td>ReservaController</td><td class="mono">BookingController</td></tr>
+      <tr><td>Usuario</td><td class="mono">User</td><td>ReservaRepository</td><td class="mono">InMemoryBookingRepository</td></tr>
+      <tr><td>Pesquisador / Visitante</td><td class="mono">Researcher / Visitor</td><td>ClimaAdapter</td><td class="mono">WeatherAdapter</td></tr>
+      <tr><td>Tecnico / Administrador</td><td class="mono">Technician / Administrator</td><td>CatalogoFacade</td><td class="mono">CatalogFacade</td></tr>
+      <tr><td>Reserva</td><td class="mono">Booking</td><td>ProximoHorarioLivre</td><td class="mono">NextFreeSlot</td></tr>
+      <tr><td>Observacao</td><td class="mono">Observation</td><td>MelhorVisibilidade</td><td class="mono">BestVisibility</td></tr>
+      <tr><td>Periodo</td><td class="mono">Period</td><td>RoteiroObservacao</td><td class="mono">ObservationScript</td></tr>
+      <tr><td>ObjetoCeleste</td><td class="mono">CelestialObject</td><td>Notificador</td><td class="mono">EmailNotifier / PushNotifier</td></tr>
+    </tbody></table></div>
+</section>
+
+<section id="fundamentals">
+  <p class="eyebrow">Teoria base · código das classes</p>
+  <h2>Fundamentos: modelos e orientação a objetos</h2>
+  <p>Um <strong>modelo</strong> é uma representação simplificada do sistema, usada para comunicar requisitos e soluções entre usuários e desenvolvedores. A <strong>análise</strong> diz <em>o que</em> o sistema faz. O <strong>projeto</strong> diz <em>como</em> ele será construído. A <strong>UML</strong> é a linguagem visual padrão para escrever esses modelos.</p>
+  <p>A orientação a objetos organiza o código em <strong>classes</strong> (moldes) e <strong>objetos</strong> (instâncias), apoiada em quatro pilares:</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Pilar</th><th>Significado</th><th>No código abaixo</th></tr></thead>
+    <tbody>
+      <tr><td>Abstração</td><td>Guardar só o que importa para o problema</td><td><code>Telescopio</code> tem o que a reserva precisa, e é abstrata</td></tr>
+      <tr><td>Encapsulamento</td><td>Esconder o estado e controlar como ele muda</td><td><code>#status</code> é privado e só muda por <code>iniciarManutencao()</code></td></tr>
+      <tr><td>Herança</td><td>Especializar uma classe geral</td><td><code>Refletor</code> e <code>Refrator</code> herdam de <code>Telescopio</code></td></tr>
+      <tr><td>Polimorfismo</td><td>Mesma mensagem, comportamento por tipo</td><td><code>calcularAumentoMaximo()</code> difere em cada telescópio</td></tr>
+    </tbody></table></div>
+  <div class="demo" data-fn="fundamentals" data-files="js/demos/fundamentals.js js/domain/period.js js/domain/user.js js/domain/telescope.js" data-title="Núcleo do domínio: período, usuários e telescópios"></div>
+</section>
+
+<section id="requirements">
+  <p class="eyebrow">Engenharia de requisitos</p>
+  <h2>Requisitos</h2>
+  <p>Os <strong>requisitos funcionais (RF)</strong> descrevem o que o sistema faz. Os <strong>não funcionais (RNF)</strong> descrevem como ele se comporta, por exemplo, que novos tipos de telescópio entrem sem alterar o código existente (RNF05). As <strong>regras de domínio (RD)</strong> vêm do mundo real e valem independentemente do software.</p>
+  <div class="table-wrap"><table id="requirements-table"><thead><tr><th>Id</th><th>Descrição</th><th>Realizado por</th></tr></thead><tbody></tbody></table></div>
+  <p>Um bom requisito é verificável. Por isso cada RF aparece ligado a pelo menos um caso de uso, e o bloco abaixo confere essa cobertura.</p>
+  <div class="demo" data-fn="requirements" data-files="js/demos/requirements.js js/domain/requirements.js" data-title="Requisitos e casos de uso como dados"></div>
+</section>
+
+<section id="use-cases">
+  <p class="eyebrow">Diagrama: casos de uso</p>
+  <h2>Casos de uso</h2>
+  <p>Um <strong>caso de uso</strong> é uma funcionalidade vista pelo ator que a usa. Os <strong>atores</strong> ficam fora da fronteira do sistema, e os casos de uso ficam dentro dela. Três relacionamentos aparecem entre casos de uso:</p>
+  <ul>
+    <li><strong>include</strong>: o caso incluído sempre acontece. Reservar um telescópio inclui verificar a disponibilidade.</li>
+    <li><strong>extend</strong>: acontece só sob condição. Alertar clima desfavorável estende a reserva.</li>
+    <li><strong>generalização</strong>: um caso especializa outro. Reservar para pesquisa e agendar sessão pública especializam reservar telescópio.</li>
+  </ul>
+  <figure class="fig" style="--w:1611px"><div class="fig-scroll"><img src="docs/diagrams/use-case.svg" alt="Diagrama de casos de uso do AstroReserva, com atores, include, extend e generalização"></div>
+    <figcaption><span>Atores à esquerda e à direita, sistema no meio. Setas tracejadas são include e extend.</span><button class="zoom" type="button">Tamanho real</button></figcaption></figure>
+</section>
+
+<section id="structure">
+  <p class="eyebrow">Diagramas: classes · objetos · pacotes</p>
+  <h2>Modelo estrutural</h2>
+  <p>O <strong>diagrama de classes</strong> mostra a estrutura estática: classes, atributos, métodos e relacionamentos.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Relacionamento</th><th>Exemplo no AstroReserva</th></tr></thead>
+    <tbody>
+      <tr><td>Associação com classe associativa</td><td><code>Usuario</code> e <code>Telescopio</code> se ligam por meio de <code>Reserva</code>, que tem período, objeto e tipo</td></tr>
+      <tr><td>Agregação</td><td><code>ProjetoPesquisa</code> tem <code>Pesquisador</code>, que existe sem o projeto</td></tr>
+      <tr><td>Composição</td><td><code>Observatorio</code> tem <code>Telescopio</code>. <code>Reserva</code> tem <code>Observacao</code>, que nasce e morre com ela</td></tr>
+      <tr><td>Generalização</td><td><code>Telescopio</code> e seus dois tipos. <code>Usuario</code> e seus quatro perfis</td></tr>
+      <tr><td>Dependência</td><td><code>Relatorio</code> usa <code>Observacao</code></td></tr>
+      <tr><td>Realização</td><td><code>NotificadorEmail</code> realiza <code>Notificador</code></td></tr>
+    </tbody></table></div>
+  <figure class="fig" style="--w:1506px"><div class="fig-scroll"><img src="docs/diagrams/class-analysis.svg" alt="Diagrama de classes de análise do AstroReserva"></div>
+    <figcaption><span>Classes de análise do domínio. A classe associativa <code>Reserva</code> pende da linha entre Usuario e Telescopio.</span><button class="zoom" type="button">Tamanho real</button></figcaption></figure>
+  <p>O <strong>diagrama de objetos</strong> é uma fotografia: instâncias reais, num instante, com valores. O bloco abaixo cria essa fotografia no código e escreve cada objeto no formato <code>nome : Classe</code>.</p>
+  <div class="demo" data-fn="structure" data-files="js/demos/structure.js js/demos/fixtures.js js/domain/observation.js js/domain/booking.js js/domain/enums.js js/domain/celestial-object.js" data-title="Classes de estado, Observacao, Reserva e um diagrama de objetos em texto"></div>
+  <p>O <strong>diagrama de pacotes</strong> agrupa as classes em camadas. A regra é que a seta de dependência aponta para baixo: a apresentação conhece a aplicação, a aplicação conhece o domínio, e a infraestrutura implementa o que o domínio pede.</p>
+  <figure class="fig" style="--w:475px"><div class="fig-scroll"><img src="docs/diagrams/package.svg" alt="Diagrama de pacotes em quatro camadas"></div>
+    <figcaption><span>Quatro camadas. A infraestrutura aponta para o domínio, o que inverte a dependência.</span><button class="zoom" type="button">Tamanho real</button></figcaption></figure>
+</section>
+
+<section id="behavior">
+  <p class="eyebrow">Diagramas: atividades · estados</p>
+  <h2>Modelo comportamental</h2>
+  <p>O <strong>diagrama de atividades</strong> mostra o fluxo de um processo, com decisões, atividades paralelas (fork e join) e <strong>raias</strong> que indicam quem é responsável por cada ação. O <strong>diagrama de estados</strong> mostra o ciclo de vida de um objeto: estados, transições e o formato <code>evento [condição de guarda] / ação</code>.</p>
+  <figure class="fig" style="--w:671px"><div class="fig-scroll"><img src="docs/diagrams/activity.svg" alt="Diagrama de atividades do processo de reservar telescópio, com raias"></div>
+    <figcaption><span>Reservar telescópio, com raias para pesquisador, sistema e serviços externos.</span><button class="zoom" type="button">Tamanho real</button></figcaption></figure>
+  <figure class="fig" style="--w:430px"><div class="fig-scroll"><img src="docs/diagrams/state-observation.svg" alt="Diagrama de estados da Observação"></div>
+    <figcaption><span>Estados da <code>Observacao</code>: Agendada, Em andamento, Concluída e Cancelada.</span><button class="zoom" type="button">Tamanho real</button></figcaption></figure>
+  <figure class="fig" style="--w:535px"><div class="fig-scroll"><img src="docs/diagrams/state-telescope.svg" alt="Diagrama de estados do Telescópio"></div>
+    <figcaption><span>Estados do <code>Telescopio</code>, com condições de guarda e ações nas transições.</span><button class="zoom" type="button">Tamanho real</button></figcaption></figure>
+  <p>No código, o diagrama de estados virou uma <strong>tabela de transições</strong> (<code>TRANSICOES</code>) e métodos com condições de guarda. O bloco a seguir exercita essa máquina, inclusive as transições proibidas, e a regra RD04 da reserva.</p>
+  <div class="demo" data-fn="states" data-files="js/demos/states.js js/domain/observation.js js/domain/booking.js" data-title="Máquina de estados de Observacao e Reserva"></div>
+</section>
+
+<section id="interaction">
+  <p class="eyebrow">Diagramas: sequência · comunicação</p>
+  <h2>Modelo de interação</h2>
+  <p>Os diagramas de interação mostram <strong>quais objetos trocam mensagens</strong> para realizar um caso de uso. O de <strong>sequência</strong> destaca a ordem no tempo: linhas de vida descendo, seta cheia para chamada síncrona, seta aberta para assíncrona, tracejada para retorno. Os fragmentos <code>alt</code>, <code>opt</code> e <code>loop</code> representam alternativas, trechos opcionais e repetições. O de <strong>comunicação</strong> mostra os mesmos objetos ligados, com mensagens numeradas, e <code>2.1</code> acontece dentro de <code>2</code>.</p>
+  <figure class="fig" style="--w:1031px"><div class="fig-scroll"><img src="docs/diagrams/communication.svg" alt="Diagrama de comunicação da reserva com mensagens numeradas"></div>
+    <figcaption><span>Comunicação: os mesmos participantes da sequência, ligados entre si.</span><button class="zoom" type="button">Tamanho real</button></figcaption></figure>
+  <div class="note"><p>O <code>ReservaService</code> abaixo <strong>registra cada mensagem que envia</strong>. Uma função transforma esse registro em um diagrama de sequência. O diagrama sai do código que realmente rodou, e os fragmentos <code>alt</code>, <code>opt</code> e <code>loop</code> só aparecem quando aquele caminho é executado.</p></div>
+  <div class="demo" data-fn="scenarios" data-files="js/demos/scenarios.js js/application/booking-service.js js/application/booking-controller.js js/application/strategies.js js/infrastructure/repository.js js/infrastructure/weather.js js/infrastructure/catalog.js js/infrastructure/notifiers.js" data-title="ReservaService, controlador e quatro cenários"></div>
+</section>
+
+<section id="design">
+  <p class="eyebrow">Diagramas: classes de projeto · componentes · implantação</p>
+  <h2>Projeto de software com UML</h2>
+  <p>No projeto, o modelo de análise vira algo construível:</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Análise</th><th>Projeto</th></tr></thead>
+    <tbody>
+      <tr><td>Classe associativa <code>Reserva</code></td><td>Classe <code>Reserva</code> com referências a <code>solicitante</code> e <code>telescopio</code></td></tr>
+      <tr><td>Associações bidirecionais</td><td>Navegabilidade em um só sentido, para reduzir acoplamento</td></tr>
+      <tr><td>Nenhuma classe técnica</td><td><code>ReservaController</code>, <code>ReservaService</code>, repositórios e gateways</td></tr>
+    </tbody></table></div>
+  <p>O código da seção anterior já é esse projeto: o serviço depende de <strong>interfaces</strong> (repositório, clima, notificador, estratégia), e as implementações entram pelo construtor.</p>
+  <figure class="fig" style="--w:1544px"><div class="fig-scroll"><img src="docs/diagrams/class-design.svg" alt="Diagrama de classes de projeto do módulo de reservas"></div>
+    <figcaption><span>Classes de projeto: controlador, serviço, interfaces e implementações.</span><button class="zoom" type="button">Tamanho real</button></figcaption></figure>
+  <p>O <strong>diagrama de componentes</strong> mostra as peças do software e as interfaces que oferecem (círculo) e exigem (meio círculo). O de <strong>implantação</strong> mostra onde cada peça roda.</p>
+  <figure class="fig" style="--w:1038px"><div class="fig-scroll"><img src="docs/diagrams/component.svg" alt="Diagrama de componentes"></div>
+    <figcaption><span>Componentes e interfaces fornecidas.</span><button class="zoom" type="button">Tamanho real</button></figcaption></figure>
+  <figure class="fig" style="--w:771px"><div class="fig-scroll"><img src="docs/diagrams/deployment.svg" alt="Diagrama de implantação"></div>
+    <figcaption><span>Implantação: navegador, servidor de aplicação, banco de dados e serviços externos.</span><button class="zoom" type="button">Tamanho real</button></figcaption></figure>
+</section>
+
+<section id="patterns">
+  <p class="eyebrow">GRASP · SOLID · GoF</p>
+  <h2>Princípios e padrões de projeto</h2>
+  <p><strong>GRASP</strong> e <strong>SOLID</strong> explicam por que as classes foram divididas assim. Os padrões <strong>GoF</strong> resolvem problemas que se repetem. Você já usou vários sem nomeá-los:</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Princípio</th><th>Onde está no AstroReserva</th></tr></thead>
+    <tbody>
+      <tr><td>GRASP Especialista</td><td><code>Periodo.sobrepoe()</code> e <code>Reserva.cancelar()</code> ficam na classe que tem os dados</td></tr>
+      <tr><td>GRASP Criador</td><td><code>ReservaService</code> cria <code>Reserva</code>. <code>Reserva.confirmar()</code> cria <code>Observacao</code></td></tr>
+      <tr><td>GRASP Controlador</td><td><code>ReservaController</code> recebe o pedido da interface</td></tr>
+      <tr><td>GRASP Baixo acoplamento, alta coesão</td><td>Serviço, repositório e notificador têm uma responsabilidade cada</td></tr>
+      <tr><td>GRASP Polimorfismo e variações protegidas</td><td><code>calcularAumentoMaximo()</code>, <code>Notificador</code>, Adapter e Facade</td></tr>
+      <tr><td>SOLID S (responsabilidade única)</td><td><code>ReservaService</code> só orquestra a reserva</td></tr>
+      <tr><td>SOLID O (aberto e fechado)</td><td>Novo tipo de telescópio é uma nova subclasse e um novo criador, sem alterar o serviço</td></tr>
+      <tr><td>SOLID L (substituição)</td><td>Qualquer <code>Telescopio</code> entra no lugar de outro no serviço</td></tr>
+      <tr><td>SOLID I (segregação de interfaces)</td><td><code>ServicoClima</code> tem um método só</td></tr>
+      <tr><td>SOLID D (inversão de dependência)</td><td>O serviço recebe abstrações no construtor</td></tr>
+    </tbody></table></div>
+
+  <h3>Factory Method: criar o tipo certo de telescópio</h3>
+  <p><strong>Problema:</strong> o cadastro precisa criar <code>Refletor</code> ou <code>Refrator</code> sem um <code>if</code> espalhado por todo lado. <strong>Solução:</strong> a classe criadora define o passo <code>criarTelescopio()</code>, e cada subclasse decide qual objeto criar.</p>
+  <figure class="fig" style="--w:377px"><div class="fig-scroll"><img src="docs/diagrams/pattern-factory-method.svg" alt="Diagrama do padrão Factory Method"></div>
+    <figcaption><span>Factory Method.</span><button class="zoom" type="button">Tamanho real</button></figcaption></figure>
+  <div class="demo" data-fn="factory" data-files="js/patterns/telescope-creator.js js/demos/patterns.js" data-title="Factory Method e o princípio aberto e fechado"></div>
+
+  <h3>Adapter: ligar o serviço de clima externo</h3>
+  <p><strong>Problema:</strong> o provedor de clima devolve JSON num formato que não controlamos. <strong>Solução:</strong> o adaptador implementa a interface que o sistema espera e traduz o formato do provedor.</p>
+  <figure class="fig" style="--w:354px"><div class="fig-scroll"><img src="docs/diagrams/pattern-adapter.svg" alt="Diagrama do padrão Adapter"></div>
+    <figcaption><span>Adapter.</span><button class="zoom" type="button">Tamanho real</button></figcaption></figure>
+  <div class="demo" data-fn="adapter" data-files="js/infrastructure/weather.js js/demos/patterns.js" data-title="Adapter: ClimaAdapter sobre uma API externa"></div>
+
+  <h3>Facade: esconder o catálogo atrás de uma operação</h3>
+  <p><strong>Problema:</strong> verificar se um objeto está visível envolve três subsistemas (cliente do catálogo, cálculo de visibilidade e cache). <strong>Solução:</strong> uma fachada oferece uma única operação simples.</p>
+  <figure class="fig" style="--w:445px"><div class="fig-scroll"><img src="docs/diagrams/pattern-facade.svg" alt="Diagrama do padrão Facade"></div>
+    <figcaption><span>Facade.</span><button class="zoom" type="button">Tamanho real</button></figcaption></figure>
+  <div class="demo" data-fn="facade" data-files="js/infrastructure/catalog.js js/demos/patterns.js" data-title="Facade: CatalogoFacade"></div>
+
+  <h3>Strategy: trocar o algoritmo de sugestão de horários</h3>
+  <p><strong>Problema:</strong> quando o horário está ocupado, há mais de um jeito de sugerir alternativas. <strong>Solução:</strong> cada algoritmo vira uma classe com a mesma interface, e o serviço usa a que receber.</p>
+  <figure class="fig" style="--w:310px"><div class="fig-scroll"><img src="docs/diagrams/pattern-strategy.svg" alt="Diagrama do padrão Strategy"></div>
+    <figcaption><span>Strategy.</span><button class="zoom" type="button">Tamanho real</button></figcaption></figure>
+  <div class="demo" data-fn="strategy" data-files="js/application/strategies.js js/demos/patterns.js" data-title="Strategy: duas estratégias de sugestão"></div>
+
+  <h3>Template Method: o roteiro de uma observação</h3>
+  <p><strong>Problema:</strong> toda observação segue os mesmos passos, mas dois deles variam conforme o tipo. <strong>Solução:</strong> a classe base fixa a ordem dos passos num método-template, e as subclasses preenchem os passos que variam.</p>
+  <figure class="fig" style="--w:274px"><div class="fig-scroll"><img src="docs/diagrams/pattern-template-method.svg" alt="Diagrama do padrão Template Method"></div>
+    <figcaption><span>Template Method.</span><button class="zoom" type="button">Tamanho real</button></figcaption></figure>
+  <div class="demo" data-fn="template" data-files="js/patterns/observation-script.js js/demos/patterns.js" data-title="Template Method: observação visual e astrofotografia"></div>
+
+  <h3>Laboratório: tudo junto, com os seus parâmetros</h3>
+  <p>O mesmo <code>ReservaService</code> agora recebe Adapter, Facade e Strategy sem ser alterado. Mude o cenário e veja o resultado e o diagrama de sequência que o código gera.</p>
+  <div class="demo" id="lab">
+    <div class="demo-head"><strong>Simulador de reserva</strong><button class="btn" id="lab-run" type="button">Simular</button></div>
+    <div class="lab">
+      <label>Quem reserva<select id="sim-user"><option value="researcher">Pesquisadora (Ana)</option><option value="visitor">Visitante (Carla)</option></select></label>
+      <label>Telescópio<select id="sim-telescope"><option value="reflector">Newton 200 mm (refletor)</option><option value="refractor">Refrator 90 mm</option></select></label>
+      <label>Tipo de reserva<select id="sim-type"><option value="research">Pesquisa</option><option value="public">Sessão pública</option></select></label>
+      <label>Objeto celeste<select id="sim-target"><option value="m45">Plêiades (M45)</option><option value="saturn">Saturno</option><option value="xyz">Objeto fora do catálogo</option></select></label>
+      <label>Horário<select id="sim-slot"><option value="night">14/11, 21:00 às 23:00 (noite)</option><option value="day">14/11, 12:00 às 14:00 (dia)</option></select></label>
+      <label>Previsão do tempo<select id="sim-weather"><option value="clear">20% de nuvens</option><option value="bad">85% de nuvens</option></select></label>
+      <label>Estratégia de sugestão<select id="sim-strategy"><option value="next">Próximo horário livre</option><option value="best">Melhor visibilidade (21h)</option></select></label>
+      <label class="check"><input type="checkbox" id="sim-busy"> Outro pesquisador já reservou este horário</label>
+      <label class="check"><input type="checkbox" id="sim-maintenance"> Telescópio em manutenção</label>
+    </div>
+    <div class="result" id="sim-result"></div>
+    <pre class="output" id="sim-output"></pre>
+    <div class="figs" id="sim-figs"></div>
+  </div>
+</section>
+
+<section id="traceability">
+  <p class="eyebrow">Validação · testes</p>
+  <h2>Validação e rastreabilidade</h2>
+  <p>Um modelo só é confiável se podemos <strong>provar</strong> que cumpre os requisitos. A <strong>matriz de rastreabilidade</strong> liga cada requisito aos casos de uso, às classes, aos diagramas e ao teste que o verifica. Assim, ao mudar um requisito, você sabe o que precisa mudar junto.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Requisito</th><th>Casos de uso</th><th>Classes</th><th>Diagramas</th><th>Teste</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">RF03</td><td>UC03, UC04</td><td>Reserva, ReservaService, Telescopio</td><td>casos de uso, classes, sequência</td><td>reserva confirma e cria observação</td></tr>
+      <tr><td class="mono">RF04, RD01, RD02</td><td>UC06</td><td>Telescopio, Periodo</td><td>classes, sequência (alt)</td><td>sem sobreposição, manutenção bloqueia</td></tr>
+      <tr><td class="mono">RF05</td><td>UC07</td><td>ServicoClima, ClimaAdapter</td><td>sequência (opt), Adapter</td><td>alerta de clima não bloqueia</td></tr>
+      <tr><td class="mono">RF06, RD04</td><td>UC08</td><td>Reserva, Observacao</td><td>estados</td><td>cancelar só antes do início</td></tr>
+      <tr><td class="mono">RF09, RD05</td><td>UC05</td><td>Reserva, Visitante</td><td>casos de uso, classes</td><td>visitante só sessão pública</td></tr>
+      <tr><td class="mono">RF10</td><td>UC14</td><td>Notificador</td><td>sequência (loop)</td><td>notifica por canal</td></tr>
+    </tbody></table></div>
+  <p>A tabela a seguir é a versão executável da matriz. Cada linha roda um teste de verdade. Marque a opção para <strong>quebrar a regra RD04 de propósito</strong> e veja qual requisito passa a falhar.</p>
+  <div class="demo" id="tests">
+    <div class="demo-head"><strong>Matriz executável: requisito, descrição e teste</strong>
+      <label style="display:flex;gap:8px;align-items:center;font-size:.88rem"><input type="checkbox" id="break-rd04"> Quebrar RD04</label>
+      <button class="btn" id="tests-run" type="button">Rodar testes</button></div>
+    <div class="table-wrap" style="margin:0;border:0;border-radius:0"><table id="matrix"><thead><tr><th>Req.</th><th>Descrição</th><th>Resultado</th></tr></thead><tbody></tbody></table></div>
+    <pre class="output" id="tests-summary" style="min-height:0"></pre>
+  </div>
+  <details class="source demo" style="margin-top:-8px"><summary>Ver o código dos testes</summary><pre id="tests-source"></pre></details>
+
+  <h3>Próximos passos para estudar</h3>
+  <ol>
+    <li><strong>Quebre outra regra</strong> no código dos blocos e rode de novo a matriz, para ver o requisito afetado.</li>
+    <li><strong>Cubra os requisitos sem teste</strong> (RF01, RF02, RF04, RF07, RF08, RF09, RF11, RF12): escreva um teste para cada um.</li>
+    <li><strong>Acrescente um requisito</strong>, por exemplo uma lista de espera quando o telescópio está ocupado, e descubra quais diagramas e classes mudam.</li>
+    <li><strong>Troque uma implementação</strong>: escreva um repositório com banco de dados de verdade e injete no lugar do repositório em memória, sem tocar no serviço.</li>
+    <li><strong>Desenhe do zero</strong> um diagrama de sequência para o caso de uso Cancelar reserva e compare com o código.</li>
+  </ol>
+</section>
+
+<footer class="page-footer">Estudo de caso AstroReserva. Os valores de abertura, aumento e visibilidade são ilustrativos e não representam regras astronômicas reais.</footer>
+</main>
+
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

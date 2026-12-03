@@ -1,0 +1,43 @@
+<svg width="274pt" height="194pt"
+ viewBox="0.00 0.00 273.50 194.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 190)">
+<title>G</title>
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-190 269.5,-190 269.5,4 -4,4"/>
+<g id="node1" class="node">
+<title>Roteiro</title>
+<polygon fill="white" stroke="transparent" points="8.5,-71 8.5,-186 264.5,-186 264.5,-71 8.5,-71"/>
+<polygon fill="none" stroke="black" points="8.5,-161.5 8.5,-185.5 264.5,-185.5 264.5,-161.5 8.5,-161.5"/>
+<text text-anchor="start" x="77.5" y="-171.7" font-family="Helvetica,sans-Serif" font-weight="bold" font-style="italic" font-size="11.00">RoteiroObservacao</text>
+<polygon fill="none" stroke="black" points="8.5,-137.5 8.5,-161.5 264.5,-161.5 264.5,-137.5 8.5,-137.5"/>
+<text text-anchor="start" x="134.5" y="-146.7" font-family="Helvetica,sans-Serif" font-size="11.00"> </text>
+<polygon fill="none" stroke="black" points="8.5,-70.5 8.5,-137.5 264.5,-137.5 264.5,-70.5 8.5,-70.5"/>
+<text text-anchor="start" x="14.5" y="-123.7" font-family="Helvetica,sans-Serif" font-size="11.00">+ executar(reserva, agora, condicoes): void</text>
+<text text-anchor="start" x="14.5" y="-112.7" font-family="Helvetica,sans-Serif" font-size="11.00"># iniciar(reserva, agora): void</text>
+<text text-anchor="start" x="14.5" y="-101.7" font-family="Helvetica,sans-Serif" font-style="italic" font-size="11.00"># prepararInstrumento(reserva): void</text>
+<text text-anchor="start" x="14.5" y="-90.7" font-family="Helvetica,sans-Serif" font-style="italic" font-size="11.00"># registrarDados(reserva): void</text>
+<text text-anchor="start" x="14.5" y="-79.7" font-family="Helvetica,sans-Serif" font-size="11.00"># finalizar(reserva, condicoes): void</text>
+</g>
+<g id="node2" class="node">
+<title>Visual</title>
+<polygon fill="white" stroke="transparent" points="0,0 0,-24 123,-24 123,0 0,0"/>
+<polygon fill="none" stroke="black" points="0.5,0 0.5,-24 123.5,-24 123.5,0 0.5,0"/>
+<text text-anchor="start" x="6.5" y="-10.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="11.00">ObservacaoVisual</text>
+</g>
+<g id="edge1" class="edge">
+<title>Roteiro&#45;&gt;Visual</title>
+<path fill="none" stroke="black" d="M93.71,-62.18C84.05,-47.43 74.87,-33.41 68.8,-24.14"/>
+<polygon fill="none" stroke="black" points="91.03,-64.47 99.44,-70.92 96.89,-60.64 91.03,-64.47"/>
+</g>
+<g id="node3" class="node">
+<title>Foto</title>
+<polygon fill="white" stroke="transparent" points="159.5,0 159.5,-24 265.5,-24 265.5,0 159.5,0"/>
+<polygon fill="none" stroke="black" points="159.5,0 159.5,-24 265.5,-24 265.5,0 159.5,0"/>
+<text text-anchor="start" x="165.5" y="-10.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="11.00">Astrofotografia</text>
+</g>
+<g id="edge2" class="edge">
+<title>Roteiro&#45;&gt;Foto</title>
+<path fill="none" stroke="black" d="M179.86,-62.18C189.65,-47.43 198.95,-33.41 205.11,-24.14"/>
+<polygon fill="none" stroke="black" points="176.67,-60.65 174.05,-70.92 182.5,-64.52 176.67,-60.65"/>
+</g>
+</g>
+</svg>

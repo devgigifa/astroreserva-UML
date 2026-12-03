@@ -1,0 +1,253 @@
+<svg width="1506pt" height="493pt"
+ viewBox="0.00 0.00 1506.00 493.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 489)">
+<title>G</title>
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-489 1502,-489 1502,4 -4,4"/>
+<g id="node1" class="node">
+<title>Usuario</title>
+<polygon fill="white" stroke="transparent" points="224,-407 224,-467 315,-467 315,-407 224,-407"/>
+<polygon fill="none" stroke="black" points="224.5,-443 224.5,-467 315.5,-467 315.5,-443 224.5,-443"/>
+<text text-anchor="start" x="246" y="-453.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-style="italic" font-size="11.00">Usuario</text>
+<polygon fill="none" stroke="black" points="224.5,-407 224.5,-443 315.5,-443 315.5,-407 224.5,-407"/>
+<text text-anchor="start" x="230.5" y="-428.2" font-family="Helvetica,sans-Serif" font-size="11.00">&#45; nome: String</text>
+<text text-anchor="start" x="230.5" y="-416.2" font-family="Helvetica,sans-Serif" font-size="11.00">&#45; email: String</text>
+</g>
+<g id="node2" class="node">
+<title>Pesquisador</title>
+<polygon fill="white" stroke="transparent" points="12.5,-272 12.5,-296 100.5,-296 100.5,-272 12.5,-272"/>
+<polygon fill="none" stroke="black" points="12.5,-272 12.5,-296 100.5,-296 100.5,-272 12.5,-272"/>
+<text text-anchor="start" x="18.5" y="-282.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="11.00">Pesquisador</text>
+</g>
+<g id="edge1" class="edge">
+<title>Usuario&#45;&gt;Pesquisador</title>
+<path fill="none" stroke="black" d="M219.26,-401.02C189.81,-380.46 151.96,-353.88 118.5,-330 102.48,-318.56 84.26,-305.31 71.74,-296.16"/>
+<polygon fill="none" stroke="black" points="217.51,-404.08 227.72,-406.93 221.52,-398.34 217.51,-404.08"/>
+</g>
+<g id="node3" class="node">
+<title>Visitante</title>
+<polygon fill="white" stroke="transparent" points="136.5,-272 136.5,-296 204.5,-296 204.5,-272 136.5,-272"/>
+<polygon fill="none" stroke="black" points="136.5,-272 136.5,-296 204.5,-296 204.5,-272 136.5,-272"/>
+<text text-anchor="start" x="142.5" y="-282.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="11.00">Visitante</text>
+</g>
+<g id="edge2" class="edge">
+<title>Usuario&#45;&gt;Visitante</title>
+<path fill="none" stroke="black" d="M244.71,-398.2C222.6,-364.47 191.64,-317.25 177.75,-296.06"/>
+<polygon fill="none" stroke="black" points="242,-400.44 250.41,-406.89 247.86,-396.6 242,-400.44"/>
+</g>
+<g id="node4" class="node">
+<title>Tecnico</title>
+<polygon fill="white" stroke="transparent" points="240.5,-272 240.5,-296 298.5,-296 298.5,-272 240.5,-272"/>
+<polygon fill="none" stroke="black" points="240.5,-272 240.5,-296 298.5,-296 298.5,-272 240.5,-272"/>
+<text text-anchor="start" x="246.5" y="-282.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="11.00">Tecnico</text>
+</g>
+<g id="edge3" class="edge">
+<title>Usuario&#45;&gt;Tecnico</title>
+<path fill="none" stroke="black" d="M269.5,-396.46C269.5,-362.87 269.5,-316.89 269.5,-296.06"/>
+<polygon fill="none" stroke="black" points="266,-396.89 269.5,-406.89 273,-396.89 266,-396.89"/>
+</g>
+<g id="node5" class="node">
+<title>Administrador</title>
+<polygon fill="white" stroke="transparent" points="334.5,-272 334.5,-296 434.5,-296 434.5,-272 334.5,-272"/>
+<polygon fill="none" stroke="black" points="334.5,-272 334.5,-296 434.5,-296 434.5,-272 334.5,-272"/>
+<text text-anchor="start" x="340.5" y="-282.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="11.00">Administrador</text>
+</g>
+<g id="edge4" class="edge">
+<title>Usuario&#45;&gt;Administrador</title>
+<path fill="none" stroke="black" d="M297.96,-398.63C323.67,-364.87 359.87,-317.34 376.08,-296.06"/>
+<polygon fill="none" stroke="black" points="294.95,-396.81 291.67,-406.89 300.52,-401.05 294.95,-396.81"/>
+</g>
+<g id="node19" class="node">
+<title>ponto_Reserva</title>
+<ellipse fill="black" stroke="black" cx="602.5" cy="-284" rx="2.88" ry="2.88"/>
+</g>
+<g id="edge9" class="edge">
+<title>Usuario&#45;&gt;ponto_Reserva</title>
+<path fill="none" stroke="black" d="M315.12,-431.73C381.38,-423.28 504.72,-398.83 581.5,-330 595.37,-317.57 600.78,-294.08 602.14,-287.04"/>
+<text text-anchor="middle" x="565" y="-357" font-family="Helvetica,sans-Serif" font-size="10.00">reserva</text>
+<text text-anchor="middle" x="328.53" y="-420.5" font-family="Helvetica,sans-Serif" font-size="10.00">0..*</text>
+</g>
+<g id="node6" class="node">
+<title>Projeto</title>
+<polygon fill="white" stroke="transparent" points="0,-413 0,-461 113,-461 113,-413 0,-413"/>
+<polygon fill="none" stroke="black" points="0.5,-437 0.5,-461 113.5,-461 113.5,-437 0.5,-437"/>
+<text text-anchor="start" x="6.5" y="-447.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="11.00">ProjetoPesquisa</text>
+<polygon fill="none" stroke="black" points="0.5,-413 0.5,-437 113.5,-437 113.5,-413 0.5,-413"/>
+<text text-anchor="start" x="6.5" y="-422.2" font-family="Helvetica,sans-Serif" font-size="11.00">&#45; titulo: String</text>
+</g>
+<g id="edge5" class="edge">
+<title>Projeto&#45;&gt;Pesquisador</title>
+<path fill="none" stroke="black" d="M56.5,-400.63C56.5,-366.9 56.5,-318.1 56.5,-296.28"/>
+<polygon fill="none" stroke="black" points="56.5,-400.74 60.5,-406.74 56.5,-412.74 52.5,-406.74 56.5,-400.74"/>
+<text text-anchor="middle" x="76.5" y="-357" font-family="Helvetica,sans-Serif" font-size="10.00">envolve</text>
+<text text-anchor="middle" x="63.26" y="-308.28" font-family="Helvetica,sans-Serif" font-size="10.00">1..*</text>
+<text text-anchor="middle" x="49.74" y="-395.74" font-family="Helvetica,sans-Serif" font-size="10.00">0..*</text>
+</g>
+<g id="node7" class="node">
+<title>Observatorio</title>
+<polygon fill="white" stroke="transparent" points="471,-272 471,-296 564,-296 564,-272 471,-272"/>
+<polygon fill="none" stroke="black" points="471.5,-272 471.5,-296 564.5,-296 564.5,-272 471.5,-272"/>
+<text text-anchor="start" x="477.5" y="-282.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="11.00">Observatorio</text>
+</g>
+<g id="node8" class="node">
+<title>Telescopio</title>
+<polygon fill="white" stroke="transparent" points="435,-73 435,-179 656,-179 656,-73 435,-73"/>
+<polygon fill="none" stroke="black" points="435.5,-155 435.5,-179 656.5,-179 656.5,-155 435.5,-155"/>
+<text text-anchor="start" x="513.5" y="-165.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-style="italic" font-size="11.00">Telescopio</text>
+<polygon fill="none" stroke="black" points="435.5,-107 435.5,-155 656.5,-155 656.5,-107 435.5,-107"/>
+<text text-anchor="start" x="441.5" y="-140.2" font-family="Helvetica,sans-Serif" font-size="11.00">&#45; modelo: String</text>
+<text text-anchor="start" x="441.5" y="-128.2" font-family="Helvetica,sans-Serif" font-size="11.00">&#45; aberturaMm: double</text>
+<text text-anchor="start" x="441.5" y="-116.2" font-family="Helvetica,sans-Serif" font-size="11.00">&#45; status: StatusTelescopio</text>
+<polygon fill="none" stroke="black" points="435.5,-73 435.5,-107 656.5,-107 656.5,-73 435.5,-73"/>
+<text text-anchor="start" x="441.5" y="-93.2" font-family="Helvetica,sans-Serif" font-size="11.00">+ estaDisponivel(p: Periodo): boolean</text>
+<text text-anchor="start" x="441.5" y="-82.2" font-family="Helvetica,sans-Serif" font-style="italic" font-size="11.00">+ calcularAumentoMaximo(): double</text>
+</g>
+<g id="edge8" class="edge">
+<title>Observatorio&#45;&gt;Telescopio</title>
+<path fill="none" stroke="black" d="M519.77,-259.41C521.48,-243.42 524.1,-221.86 527.5,-203 528.9,-195.26 530.58,-187.13 532.36,-179.17"/>
+<polygon fill="black" stroke="black" points="519.72,-259.87 523.1,-266.25 518.51,-271.81 515.14,-265.44 519.72,-259.87"/>
+<text text-anchor="middle" x="543.5" y="-206" font-family="Helvetica,sans-Serif" font-size="10.00">possui</text>
+<text text-anchor="middle" x="535.82" y="-192.3" font-family="Helvetica,sans-Serif" font-size="10.00">1..*</text>
+<text text-anchor="middle" x="513.25" y="-254.2" font-family="Helvetica,sans-Serif" font-size="10.00">1</text>
+</g>
+<g id="node9" class="node">
+<title>Refletor</title>
+<polygon fill="white" stroke="transparent" points="465.5,0 465.5,-24 527.5,-24 527.5,0 465.5,0"/>
+<polygon fill="none" stroke="black" points="465.5,0 465.5,-24 527.5,-24 527.5,0 465.5,0"/>
+<text text-anchor="start" x="471.5" y="-10.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="11.00">Refletor</text>
+</g>
+<g id="edge6" class="edge">
+<title>Telescopio&#45;&gt;Refletor</title>
+<path fill="none" stroke="black" d="M518.59,-63.5C511.98,-48.39 505.61,-33.83 501.42,-24.25"/>
+<polygon fill="none" stroke="black" points="515.51,-65.18 522.72,-72.93 521.92,-62.37 515.51,-65.18"/>
+</g>
+<g id="node10" class="node">
+<title>Refrator</title>
+<polygon fill="white" stroke="transparent" points="563.5,0 563.5,-24 627.5,-24 627.5,0 563.5,0"/>
+<polygon fill="none" stroke="black" points="563.5,0 563.5,-24 627.5,-24 627.5,0 563.5,0"/>
+<text text-anchor="start" x="569.5" y="-10.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="11.00">Refrator</text>
+</g>
+<g id="edge7" class="edge">
+<title>Telescopio&#45;&gt;Refrator</title>
+<path fill="none" stroke="black" d="M572.96,-63.5C579.7,-48.39 586.2,-33.83 590.48,-24.25"/>
+<polygon fill="none" stroke="black" points="569.62,-62.38 568.74,-72.93 576.02,-65.23 569.62,-62.38"/>
+</g>
+<g id="node11" class="node">
+<title>Reserva</title>
+<polygon fill="white" stroke="transparent" points="776.5,-389 776.5,-485 918.5,-485 918.5,-389 776.5,-389"/>
+<polygon fill="none" stroke="black" points="776.5,-461 776.5,-485 918.5,-485 918.5,-461 776.5,-461"/>
+<text text-anchor="start" x="822" y="-471.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="11.00">Reserva</text>
+<polygon fill="none" stroke="black" points="776.5,-425 776.5,-461 918.5,-461 918.5,-425 776.5,-425"/>
+<text text-anchor="start" x="782.5" y="-446.2" font-family="Helvetica,sans-Serif" font-size="11.00">&#45; tipo: TipoReserva</text>
+<text text-anchor="start" x="782.5" y="-434.2" font-family="Helvetica,sans-Serif" font-size="11.00">&#45; status: StatusReserva</text>
+<polygon fill="none" stroke="black" points="776.5,-389 776.5,-425 918.5,-425 918.5,-389 776.5,-389"/>
+<text text-anchor="start" x="782.5" y="-410.2" font-family="Helvetica,sans-Serif" font-size="11.00">+ confirmar(): void</text>
+<text text-anchor="start" x="782.5" y="-398.2" font-family="Helvetica,sans-Serif" font-size="11.00">+ cancelar(): void</text>
+</g>
+<g id="node12" class="node">
+<title>Periodo</title>
+<polygon fill="white" stroke="transparent" points="641.5,-238 641.5,-330 855.5,-330 855.5,-238 641.5,-238"/>
+<polygon fill="none" stroke="black" points="641.5,-298 641.5,-330 855.5,-330 855.5,-298 641.5,-298"/>
+<text text-anchor="start" x="732" y="-317.8" font-family="Helvetica,sans-Serif" font-size="9.00">«valor»</text>
+<text text-anchor="start" x="724.5" y="-307.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="11.00">Periodo</text>
+<polygon fill="none" stroke="black" points="641.5,-262 641.5,-298 855.5,-298 855.5,-262 641.5,-262"/>
+<text text-anchor="start" x="647.5" y="-283.2" font-family="Helvetica,sans-Serif" font-size="11.00">&#45; inicio: DateTime</text>
+<text text-anchor="start" x="647.5" y="-271.2" font-family="Helvetica,sans-Serif" font-size="11.00">&#45; fim: DateTime</text>
+<polygon fill="none" stroke="black" points="641.5,-238 641.5,-262 855.5,-262 855.5,-238 641.5,-238"/>
+<text text-anchor="start" x="647.5" y="-247.2" font-family="Helvetica,sans-Serif" font-size="11.00">+ sobrepoe(outro: Periodo): boolean</text>
+</g>
+<g id="edge12" class="edge">
+<title>Reserva&#45;&gt;Periodo</title>
+<path fill="none" stroke="black" d="M809.7,-378.34C799.23,-362.37 788.02,-345.27 778.09,-330.13"/>
+<polygon fill="black" stroke="black" points="809.87,-378.6 816.5,-381.43 816.45,-388.64 809.81,-385.81 809.87,-378.6"/>
+<text text-anchor="middle" x="791.7" y="-336.05" font-family="Helvetica,sans-Serif" font-size="10.00">1</text>
+</g>
+<g id="node13" class="node">
+<title>Objeto</title>
+<polygon fill="white" stroke="transparent" points="892,-254 892,-314 1001,-314 1001,-254 892,-254"/>
+<polygon fill="none" stroke="black" points="892.5,-290 892.5,-314 1001.5,-314 1001.5,-290 892.5,-290"/>
+<text text-anchor="start" x="903" y="-300.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="11.00">ObjetoCeleste</text>
+<polygon fill="none" stroke="black" points="892.5,-254 892.5,-290 1001.5,-290 1001.5,-254 892.5,-254"/>
+<text text-anchor="start" x="898.5" y="-275.2" font-family="Helvetica,sans-Serif" font-size="11.00">&#45; nome: String</text>
+<text text-anchor="start" x="898.5" y="-263.2" font-family="Helvetica,sans-Serif" font-size="11.00">&#45; tipo: TipoObjeto</text>
+</g>
+<g id="edge13" class="edge">
+<title>Reserva&#45;&gt;Objeto</title>
+<path fill="none" stroke="black" d="M878.55,-388.64C892.48,-367.39 908.69,-342.68 921.78,-322.71"/>
+<polygon fill="black" stroke="black" points="927.37,-314.19 925.65,-325.02 924.62,-318.37 921.88,-322.55 921.88,-322.55 921.88,-322.55 924.62,-318.37 918.12,-320.08 927.37,-314.19 927.37,-314.19"/>
+<text text-anchor="middle" x="911.5" y="-357" font-family="Helvetica,sans-Serif" font-size="10.00">alvo</text>
+<text text-anchor="middle" x="925.07" y="-327.52" font-family="Helvetica,sans-Serif" font-size="10.00">1</text>
+<text text-anchor="middle" x="880.85" y="-370.3" font-family="Helvetica,sans-Serif" font-size="10.00">0..*</text>
+</g>
+<g id="node14" class="node">
+<title>Observacao</title>
+<polygon fill="white" stroke="transparent" points="1037,-254 1037,-314 1200,-314 1200,-254 1037,-254"/>
+<polygon fill="none" stroke="black" points="1037.5,-290 1037.5,-314 1200.5,-314 1200.5,-290 1037.5,-290"/>
+<text text-anchor="start" x="1082.5" y="-300.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="11.00">Observacao</text>
+<polygon fill="none" stroke="black" points="1037.5,-254 1037.5,-290 1200.5,-290 1200.5,-254 1037.5,-254"/>
+<text text-anchor="start" x="1043.5" y="-275.2" font-family="Helvetica,sans-Serif" font-size="11.00">&#45; condicoesCeu: String</text>
+<text text-anchor="start" x="1043.5" y="-263.2" font-family="Helvetica,sans-Serif" font-size="11.00">&#45; status: StatusObservacao</text>
+</g>
+<g id="edge14" class="edge">
+<title>Reserva&#45;&gt;Observacao</title>
+<path fill="none" stroke="black" d="M929.21,-390.47C973.67,-365.7 1027.36,-335.78 1066.18,-314.15"/>
+<polygon fill="black" stroke="black" points="929.18,-390.49 925.89,-396.9 918.7,-396.33 922,-389.91 929.18,-390.49"/>
+<text text-anchor="middle" x="1002.5" y="-357" font-family="Helvetica,sans-Serif" font-size="10.00">gera</text>
+<text text-anchor="middle" x="1056.81" y="-324.62" font-family="Helvetica,sans-Serif" font-size="10.00">0..1</text>
+<text text-anchor="middle" x="928.08" y="-380.86" font-family="Helvetica,sans-Serif" font-size="10.00">1</text>
+</g>
+<g id="edge11" class="edge">
+<title>Reserva&#45;&gt;ponto_Reserva</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M776.33,-416.38C728.09,-400.01 665.67,-372.4 623.5,-330 610.37,-316.8 604.45,-293.84 602.92,-286.99"/>
+</g>
+<g id="node15" class="node">
+<title>Notificador</title>
+<polygon fill="white" stroke="transparent" points="1286,-397 1286,-477 1449,-477 1449,-397 1286,-397"/>
+<polygon fill="none" stroke="black" points="1286.5,-445 1286.5,-477 1449.5,-477 1449.5,-445 1286.5,-445"/>
+<text text-anchor="start" x="1342.5" y="-464.8" font-family="Helvetica,sans-Serif" font-size="9.00">«interface»</text>
+<text text-anchor="start" x="1333.5" y="-454.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="11.00">Notificador</text>
+<polygon fill="none" stroke="black" points="1286.5,-421 1286.5,-445 1449.5,-445 1449.5,-421 1286.5,-421"/>
+<text text-anchor="start" x="1366" y="-430.2" font-family="Helvetica,sans-Serif" font-size="11.00"> </text>
+<polygon fill="none" stroke="black" points="1286.5,-397 1286.5,-421 1449.5,-421 1449.5,-397 1286.5,-397"/>
+<text text-anchor="start" x="1292.5" y="-406.2" font-family="Helvetica,sans-Serif" font-size="11.00">+ enviar(msg: String): void</text>
+</g>
+<g id="node16" class="node">
+<title>Email</title>
+<polygon fill="white" stroke="transparent" points="1236,-272 1236,-296 1351,-296 1351,-272 1236,-272"/>
+<polygon fill="none" stroke="black" points="1236.5,-272 1236.5,-296 1351.5,-296 1351.5,-272 1236.5,-272"/>
+<text text-anchor="start" x="1242.5" y="-282.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="11.00">NotificadorEmail</text>
+</g>
+<g id="edge15" class="edge">
+<title>Notificador&#45;&gt;Email</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M1343.68,-387.4C1327.85,-355.09 1308.31,-315.22 1298.97,-296.16"/>
+<polygon fill="none" stroke="black" points="1340.71,-389.28 1348.25,-396.72 1346.99,-386.2 1340.71,-389.28"/>
+</g>
+<g id="node17" class="node">
+<title>Push</title>
+<polygon fill="white" stroke="transparent" points="1387,-272 1387,-296 1498,-296 1498,-272 1387,-272"/>
+<polygon fill="none" stroke="black" points="1387.5,-272 1387.5,-296 1498.5,-296 1498.5,-272 1387.5,-272"/>
+<text text-anchor="start" x="1393.5" y="-282.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="11.00">NotificadorPush</text>
+</g>
+<g id="edge16" class="edge">
+<title>Notificador&#45;&gt;Push</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M1391.64,-387.4C1407.69,-355.09 1427.49,-315.22 1436.95,-296.16"/>
+<polygon fill="none" stroke="black" points="1388.32,-386.21 1387.01,-396.72 1394.59,-389.32 1388.32,-386.21"/>
+</g>
+<g id="node18" class="node">
+<title>Relatorio</title>
+<polygon fill="white" stroke="transparent" points="1084,-425 1084,-449 1153,-449 1153,-425 1084,-425"/>
+<polygon fill="none" stroke="black" points="1084.5,-425 1084.5,-449 1153.5,-449 1153.5,-425 1084.5,-425"/>
+<text text-anchor="start" x="1090.5" y="-435.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="11.00">Relatorio</text>
+</g>
+<g id="edge17" class="edge">
+<title>Relatorio&#45;&gt;Observacao</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M1118.5,-424.65C1118.5,-403.67 1118.5,-357.91 1118.5,-324.47"/>
+<polygon fill="black" stroke="black" points="1118.5,-314.09 1123,-324.09 1118.5,-319.09 1118.5,-324.09 1118.5,-324.09 1118.5,-324.09 1118.5,-319.09 1114,-324.09 1118.5,-314.09 1118.5,-314.09"/>
+<text text-anchor="middle" x="1133.5" y="-357" font-family="Helvetica,sans-Serif" font-size="10.00">«usa»</text>
+</g>
+<g id="edge10" class="edge">
+<title>ponto_Reserva&#45;&gt;Telescopio</title>
+<path fill="none" stroke="black" d="M601.78,-281.03C597.93,-270.48 579.38,-219.72 564.62,-179.32"/>
+<text text-anchor="middle" x="575.94" y="-188.12" font-family="Helvetica,sans-Serif" font-size="10.00">0..*</text>
+</g>
+</g>
+</svg>

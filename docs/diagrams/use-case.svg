@@ -1,0 +1,232 @@
+<svg width="1611pt" height="576pt"
+ viewBox="0.00 0.00 1610.83 576.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 572)">
+<title>G</title>
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-572 1606.83,-572 1606.83,4 -4,4"/>
+<g id="clust1" class="cluster">
+<title>cluster_sis</title>
+<path fill="none" stroke="#666666" d="M303,-103C303,-103 1387.83,-103 1387.83,-103 1393.83,-103 1399.83,-109 1399.83,-115 1399.83,-115 1399.83,-512 1399.83,-512 1399.83,-518 1393.83,-524 1387.83,-524 1387.83,-524 303,-524 303,-524 297,-524 291,-518 291,-512 291,-512 291,-115 291,-115 291,-109 297,-103 303,-103"/>
+<text text-anchor="middle" x="845.42" y="-510.4" font-family="Helvetica,sans-Serif" font-size="12.00">AstroReserva</text>
+</g>
+<g id="node1" class="node">
+<title>U</title>
+<path fill="#e8f0fe" stroke="black" d="M47,-263C47,-263 12,-263 12,-263 6,-263 0,-257 0,-251 0,-251 0,-239 0,-239 0,-233 6,-227 12,-227 12,-227 47,-227 47,-227 53,-227 59,-233 59,-239 59,-239 59,-251 59,-251 59,-257 53,-263 47,-263"/>
+<text text-anchor="middle" x="29.5" y="-248.2" font-family="Helvetica,sans-Serif" font-size="11.00">«ator»</text>
+<text text-anchor="middle" x="29.5" y="-236.2" font-family="Helvetica,sans-Serif" font-size="11.00">Usuário</text>
+</g>
+<g id="node2" class="node">
+<title>P</title>
+<path fill="#e8f0fe" stroke="black" d="M208.5,-166C208.5,-166 149.5,-166 149.5,-166 143.5,-166 137.5,-160 137.5,-154 137.5,-154 137.5,-142 137.5,-142 137.5,-136 143.5,-130 149.5,-130 149.5,-130 208.5,-130 208.5,-130 214.5,-130 220.5,-136 220.5,-142 220.5,-142 220.5,-154 220.5,-154 220.5,-160 214.5,-166 208.5,-166"/>
+<text text-anchor="middle" x="179" y="-151.2" font-family="Helvetica,sans-Serif" font-size="11.00">«ator»</text>
+<text text-anchor="middle" x="179" y="-139.2" font-family="Helvetica,sans-Serif" font-size="11.00">Pesquisador</text>
+</g>
+<g id="edge1" class="edge">
+<title>U&#45;&gt;P</title>
+<path fill="none" stroke="black" d="M66.33,-221.44C92.24,-204.4 126.74,-181.71 150.5,-166.09"/>
+<polygon fill="none" stroke="black" points="64.33,-218.56 57.9,-226.98 68.18,-224.41 64.33,-218.56"/>
+</g>
+<g id="node3" class="node">
+<title>V</title>
+<path fill="#e8f0fe" stroke="black" d="M199.5,-36C199.5,-36 158.5,-36 158.5,-36 152.5,-36 146.5,-30 146.5,-24 146.5,-24 146.5,-12 146.5,-12 146.5,-6 152.5,0 158.5,0 158.5,0 199.5,0 199.5,0 205.5,0 211.5,-6 211.5,-12 211.5,-12 211.5,-24 211.5,-24 211.5,-30 205.5,-36 199.5,-36"/>
+<text text-anchor="middle" x="179" y="-21.2" font-family="Helvetica,sans-Serif" font-size="11.00">«ator»</text>
+<text text-anchor="middle" x="179" y="-9.2" font-family="Helvetica,sans-Serif" font-size="11.00">Visitante</text>
+</g>
+<g id="edge2" class="edge">
+<title>U&#45;&gt;V</title>
+<path fill="none" stroke="black" d="M47.96,-218.13C78.34,-171.37 140.18,-76.21 166.12,-36.28"/>
+<polygon fill="none" stroke="black" points="44.83,-216.52 42.32,-226.81 50.7,-220.33 44.83,-216.52"/>
+</g>
+<g id="node4" class="node">
+<title>T</title>
+<path fill="#e8f0fe" stroke="black" d="M195,-422C195,-422 163,-422 163,-422 157,-422 151,-416 151,-410 151,-410 151,-398 151,-398 151,-392 157,-386 163,-386 163,-386 195,-386 195,-386 201,-386 207,-392 207,-398 207,-398 207,-410 207,-410 207,-416 201,-422 195,-422"/>
+<text text-anchor="middle" x="179" y="-407.2" font-family="Helvetica,sans-Serif" font-size="11.00">«ator»</text>
+<text text-anchor="middle" x="179" y="-395.2" font-family="Helvetica,sans-Serif" font-size="11.00">Técnico</text>
+</g>
+<g id="edge3" class="edge">
+<title>U&#45;&gt;T</title>
+<path fill="none" stroke="black" d="M54.59,-270.96C84.62,-303.34 135.17,-357.83 161.28,-385.97"/>
+<polygon fill="none" stroke="black" points="56.79,-268.19 47.42,-263.24 51.66,-272.95 56.79,-268.19"/>
+</g>
+<g id="node5" class="node">
+<title>A</title>
+<path fill="#e8f0fe" stroke="black" d="M214,-321C214,-321 144,-321 144,-321 138,-321 132,-315 132,-309 132,-309 132,-297 132,-297 132,-291 138,-285 144,-285 144,-285 214,-285 214,-285 220,-285 226,-291 226,-297 226,-297 226,-309 226,-309 226,-315 220,-321 214,-321"/>
+<text text-anchor="middle" x="179" y="-306.2" font-family="Helvetica,sans-Serif" font-size="11.00">«ator»</text>
+<text text-anchor="middle" x="179" y="-294.2" font-family="Helvetica,sans-Serif" font-size="11.00">Administrador</text>
+</g>
+<g id="edge4" class="edge">
+<title>U&#45;&gt;A</title>
+<path fill="none" stroke="black" d="M68.71,-260.03C88.1,-267.65 111.79,-276.97 132.16,-284.97"/>
+<polygon fill="none" stroke="black" points="69.88,-256.72 59.29,-256.32 67.32,-263.24 69.88,-256.72"/>
+</g>
+<g id="node8" class="node">
+<title>UC01</title>
+<ellipse fill="white" stroke="black" cx="396.42" cy="-245" rx="44.5" ry="18"/>
+<text text-anchor="middle" x="396.42" y="-242.2" font-family="Helvetica,sans-Serif" font-size="11.00">Autenticar</text>
+</g>
+<g id="edge5" class="edge">
+<title>U&#45;&gt;UC01</title>
+<path fill="none" stroke="black" d="M59.13,-245C122.73,-245 276.08,-245 351.72,-245"/>
+</g>
+<g id="node9" class="node">
+<title>UC02</title>
+<ellipse fill="white" stroke="black" cx="396.42" cy="-187" rx="68.61" ry="18"/>
+<text text-anchor="middle" x="396.42" y="-184.2" font-family="Helvetica,sans-Serif" font-size="11.00">Buscar telescópio</text>
+</g>
+<g id="edge6" class="edge">
+<title>P&#45;&gt;UC02</title>
+<path fill="none" stroke="black" d="M220.52,-155.34C254.16,-161.43 302.35,-170.15 339.64,-176.9"/>
+</g>
+<g id="node11" class="node">
+<title>UC04</title>
+<ellipse fill="white" stroke="black" cx="1039.12" cy="-187" rx="88.29" ry="18"/>
+<text text-anchor="middle" x="1039.12" y="-184.2" font-family="Helvetica,sans-Serif" font-size="11.00">Reservar para pesquisa</text>
+</g>
+<g id="edge7" class="edge">
+<title>P&#45;&gt;UC04</title>
+<path fill="none" stroke="black" d="M199.82,-129.7C220.69,-111.78 255.43,-85.65 291,-75 421.99,-35.79 835.2,-134.74 984.03,-172.81"/>
+</g>
+<g id="node15" class="node">
+<title>UC08</title>
+<ellipse fill="white" stroke="black" cx="721.28" cy="-294" rx="109.39" ry="18"/>
+<text text-anchor="middle" x="721.28" y="-291.2" font-family="Helvetica,sans-Serif" font-size="11.00">Cancelar ou remarcar reserva</text>
+</g>
+<g id="edge8" class="edge">
+<title>P&#45;&gt;UC08</title>
+<path fill="none" stroke="black" d="M215.03,-129.87C275.29,-101.37 401.06,-53.85 493.83,-100 571.67,-138.72 541.59,-204.77 611.83,-256 625.61,-266.05 642.29,-273.63 658.38,-279.26"/>
+</g>
+<g id="node16" class="node">
+<title>UC09</title>
+<ellipse fill="white" stroke="black" cx="396.42" cy="-129" rx="80.66" ry="18"/>
+<text text-anchor="middle" x="396.42" y="-126.2" font-family="Helvetica,sans-Serif" font-size="11.00">Registrar observação</text>
+</g>
+<g id="edge9" class="edge">
+<title>P&#45;&gt;UC09</title>
+<path fill="none" stroke="black" d="M220.52,-144.43C248.79,-141.93 287.36,-138.53 321.08,-135.56"/>
+</g>
+<g id="node19" class="node">
+<title>UC12</title>
+<ellipse fill="white" stroke="black" cx="396.42" cy="-303" rx="59.56" ry="18"/>
+<text text-anchor="middle" x="396.42" y="-300.2" font-family="Helvetica,sans-Serif" font-size="11.00">Emitir relatório</text>
+</g>
+<g id="edge10" class="edge">
+<title>P&#45;&gt;UC12</title>
+<path fill="none" stroke="black" d="M191.19,-166.44C208.9,-194.03 246.04,-245.83 291,-274 306.7,-283.84 325.78,-290.4 343.31,-294.75"/>
+</g>
+<g id="node12" class="node">
+<title>UC05</title>
+<ellipse fill="white" stroke="black" cx="1039.12" cy="-129" rx="88.29" ry="18"/>
+<text text-anchor="middle" x="1039.12" y="-126.2" font-family="Helvetica,sans-Serif" font-size="11.00">Agendar sessão pública</text>
+</g>
+<g id="edge11" class="edge">
+<title>V&#45;&gt;UC05</title>
+<path fill="none" stroke="black" d="M211.62,-20.29C306.05,-27.36 594.08,-50.58 830.72,-87 881.19,-94.77 938,-106.48 979.38,-115.57"/>
+</g>
+<g id="node17" class="node">
+<title>UC10</title>
+<ellipse fill="white" stroke="black" cx="396.42" cy="-477" rx="83.67" ry="18"/>
+<text text-anchor="middle" x="396.42" y="-474.2" font-family="Helvetica,sans-Serif" font-size="11.00">Registrar manutenção</text>
+</g>
+<g id="edge12" class="edge">
+<title>T&#45;&gt;UC10</title>
+<path fill="none" stroke="black" d="M207.07,-415.67C229.36,-425.05 261.92,-438.23 291,-448 307.41,-453.51 325.51,-458.81 341.96,-463.33"/>
+</g>
+<g id="node18" class="node">
+<title>UC11</title>
+<ellipse fill="white" stroke="black" cx="396.42" cy="-419" rx="76.94" ry="18"/>
+<text text-anchor="middle" x="396.42" y="-416.2" font-family="Helvetica,sans-Serif" font-size="11.00">Gerenciar cadastros</text>
+</g>
+<g id="edge13" class="edge">
+<title>A&#45;&gt;UC11</title>
+<path fill="none" stroke="black" d="M198.44,-321.26C219.25,-340.91 254.94,-371.78 291,-390 305.44,-397.3 321.96,-402.96 337.54,-407.27"/>
+</g>
+<g id="edge14" class="edge">
+<title>A&#45;&gt;UC12</title>
+<path fill="none" stroke="black" d="M226.21,-303C258.48,-303 301.82,-303 336.56,-303"/>
+</g>
+<g id="node6" class="node">
+<title>CL</title>
+<path fill="#fff4e5" stroke="black" d="M763.78,-568C763.78,-568 678.78,-568 678.78,-568 672.78,-568 666.78,-562 666.78,-556 666.78,-556 666.78,-544 666.78,-544 666.78,-538 672.78,-532 678.78,-532 678.78,-532 763.78,-532 763.78,-532 769.78,-532 775.78,-538 775.78,-544 775.78,-544 775.78,-556 775.78,-556 775.78,-562 769.78,-568 763.78,-568"/>
+<text text-anchor="middle" x="721.28" y="-553.2" font-family="Helvetica,sans-Serif" font-size="11.00">«sistema»</text>
+<text text-anchor="middle" x="721.28" y="-541.2" font-family="Helvetica,sans-Serif" font-size="11.00">Serviço de Clima</text>
+</g>
+<g id="node7" class="node">
+<title>CA</title>
+<path fill="#fff4e5" stroke="black" d="M1590.83,-205C1590.83,-205 1476.83,-205 1476.83,-205 1470.83,-205 1464.83,-199 1464.83,-193 1464.83,-193 1464.83,-181 1464.83,-181 1464.83,-175 1470.83,-169 1476.83,-169 1476.83,-169 1590.83,-169 1590.83,-169 1596.83,-169 1602.83,-175 1602.83,-181 1602.83,-181 1602.83,-193 1602.83,-193 1602.83,-199 1596.83,-205 1590.83,-205"/>
+<text text-anchor="middle" x="1533.83" y="-190.2" font-family="Helvetica,sans-Serif" font-size="11.00">«sistema»</text>
+<text text-anchor="middle" x="1533.83" y="-178.2" font-family="Helvetica,sans-Serif" font-size="11.00">Catálogo Astronômico</text>
+</g>
+<g id="node10" class="node">
+<title>UC03</title>
+<ellipse fill="white" stroke="black" cx="721.28" cy="-227" rx="75.54" ry="18"/>
+<text text-anchor="middle" x="721.28" y="-224.2" font-family="Helvetica,sans-Serif" font-size="11.00">Reservar telescópio</text>
+</g>
+<g id="edge17" class="edge">
+<title>UC03&#45;&gt;UC04</title>
+<path fill="none" stroke="black" d="M798.62,-217.33C848.74,-210.98 913.97,-202.72 963.7,-196.43"/>
+<polygon fill="none" stroke="black" points="797.97,-213.89 788.49,-218.61 798.85,-220.83 797.97,-213.89"/>
+</g>
+<g id="edge18" class="edge">
+<title>UC03&#45;&gt;UC05</title>
+<path fill="none" stroke="black" d="M777.9,-209.74C837.98,-191.1 932.73,-161.7 989.8,-143.99"/>
+<polygon fill="none" stroke="black" points="776.72,-206.44 768.2,-212.75 778.79,-213.13 776.72,-206.44"/>
+</g>
+<g id="node13" class="node">
+<title>UC06</title>
+<ellipse fill="white" stroke="black" cx="1039.12" cy="-245" rx="88.29" ry="18"/>
+<text text-anchor="middle" x="1039.12" y="-242.2" font-family="Helvetica,sans-Serif" font-size="11.00">Verificar disponibilidade</text>
+</g>
+<g id="edge19" class="edge">
+<title>UC03&#45;&gt;UC06</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M796.39,-224.5C832.19,-223.93 875.73,-224.17 914.72,-227 929.78,-228.09 945.79,-229.92 961.11,-232.01"/>
+<polygon fill="black" stroke="black" points="971.07,-233.42 960.54,-236.48 966.11,-232.72 961.16,-232.02 961.16,-232.02 961.16,-232.02 966.11,-232.72 961.79,-227.57 971.07,-233.42 971.07,-233.42"/>
+<text text-anchor="middle" x="890.72" y="-230" font-family="Helvetica,sans-Serif" font-size="10.00">«include»</text>
+</g>
+<g id="node21" class="node">
+<title>UC14</title>
+<ellipse fill="white" stroke="black" cx="1039.12" cy="-303" rx="64.19" ry="18"/>
+<text text-anchor="middle" x="1039.12" y="-300.2" font-family="Helvetica,sans-Serif" font-size="11.00">Notificar usuário</text>
+</g>
+<g id="edge20" class="edge">
+<title>UC03&#45;&gt;UC14</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M775.14,-239.72C831.75,-253.34 921.32,-274.89 979.9,-288.99"/>
+<polygon fill="black" stroke="black" points="989.75,-291.36 978.97,-293.4 984.89,-290.19 980.03,-289.02 980.03,-289.02 980.03,-289.02 984.89,-290.19 981.08,-284.65 989.75,-291.36 989.75,-291.36"/>
+<text text-anchor="middle" x="890.72" y="-274" font-family="Helvetica,sans-Serif" font-size="10.00">«include»</text>
+</g>
+<g id="node20" class="node">
+<title>UC13</title>
+<ellipse fill="white" stroke="black" cx="1319.67" cy="-187" rx="72.32" ry="18"/>
+<text text-anchor="middle" x="1319.67" y="-184.2" font-family="Helvetica,sans-Serif" font-size="11.00">Consultar catálogo</text>
+</g>
+<g id="edge21" class="edge">
+<title>UC04&#45;&gt;UC13</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M1127.87,-187C1162.7,-187 1202.54,-187 1236.77,-187"/>
+<polygon fill="black" stroke="black" points="1247.2,-187 1237.2,-191.5 1242.2,-187 1237.2,-187 1237.2,-187 1237.2,-187 1242.2,-187 1237.2,-182.5 1247.2,-187 1247.2,-187"/>
+<text text-anchor="middle" x="1187.51" y="-190" font-family="Helvetica,sans-Serif" font-size="10.00">«include»</text>
+</g>
+<g id="node14" class="node">
+<title>UC07</title>
+<ellipse fill="white" stroke="black" cx="396.42" cy="-361" rx="97.33" ry="18"/>
+<text text-anchor="middle" x="396.42" y="-358.2" font-family="Helvetica,sans-Serif" font-size="11.00">Alertar clima desfavorável</text>
+</g>
+<g id="edge15" class="edge">
+<title>UC07&#45;&gt;CL</title>
+<path fill="none" stroke="black" d="M461.18,-374.53C472.57,-378.49 483.95,-383.56 493.83,-390 561.43,-434.07 542.28,-487.08 611.83,-528 628.31,-537.69 648.36,-543.17 666.72,-546.25"/>
+</g>
+<g id="edge23" class="edge">
+<title>UC07&#45;&gt;UC03</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M453.75,-346.37C467.1,-342.27 481.14,-337.43 493.83,-332 549.28,-308.28 556.93,-289.96 611.83,-265 628.53,-257.41 647.23,-250.37 664.33,-244.46"/>
+<polygon fill="black" stroke="black" points="674.19,-241.12 666.16,-248.59 669.45,-242.72 664.72,-244.33 664.72,-244.33 664.72,-244.33 669.45,-242.72 663.27,-240.07 674.19,-241.12 674.19,-241.12"/>
+<text text-anchor="middle" x="552.83" y="-316" font-family="Helvetica,sans-Serif" font-size="10.00">«extend»</text>
+</g>
+<g id="edge22" class="edge">
+<title>UC08&#45;&gt;UC14</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M829.21,-297.05C873.92,-298.32 924.73,-299.77 965.05,-300.92"/>
+<polygon fill="black" stroke="black" points="975.07,-301.2 964.94,-305.42 970.07,-301.06 965.07,-300.92 965.07,-300.92 965.07,-300.92 970.07,-301.06 965.2,-296.42 975.07,-301.2 975.07,-301.2"/>
+<text text-anchor="middle" x="890.72" y="-302" font-family="Helvetica,sans-Serif" font-size="10.00">«include»</text>
+</g>
+<g id="edge16" class="edge">
+<title>UC13&#45;&gt;CA</title>
+<path fill="none" stroke="black" d="M1391.91,-187C1415.39,-187 1441.42,-187 1464.66,-187"/>
+</g>
+</g>
+</svg>

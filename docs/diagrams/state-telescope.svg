@@ -1,0 +1,66 @@
+<svg width="535pt" height="370pt"
+ viewBox="0.00 0.00 534.97 370.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 366)">
+<title>G</title>
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-366 530.97,-366 530.97,4 -4,4"/>
+<g id="node1" class="node">
+<title>ini</title>
+<ellipse fill="black" stroke="black" cx="330.97" cy="-355" rx="7" ry="7"/>
+</g>
+<g id="node2" class="node">
+<title>Disponivel</title>
+<path fill="#fffbe6" stroke="black" d="M355.97,-268C355.97,-268 305.97,-268 305.97,-268 299.97,-268 293.97,-262 293.97,-256 293.97,-256 293.97,-244 293.97,-244 293.97,-238 299.97,-232 305.97,-232 305.97,-232 355.97,-232 355.97,-232 361.97,-232 367.97,-238 367.97,-244 367.97,-244 367.97,-256 367.97,-256 367.97,-262 361.97,-268 355.97,-268"/>
+<text text-anchor="middle" x="330.97" y="-247.2" font-family="Helvetica,sans-Serif" font-size="11.00">Disponível</text>
+</g>
+<g id="edge1" class="edge">
+<title>ini&#45;&gt;Disponivel</title>
+<path fill="none" stroke="black" d="M330.97,-347.87C330.97,-334.5 330.97,-302.03 330.97,-278.36"/>
+<polygon fill="black" stroke="black" points="334.47,-278.2 330.97,-268.2 327.47,-278.2 334.47,-278.2"/>
+<text text-anchor="middle" x="371.97" y="-311" font-family="Helvetica,sans-Serif" font-size="10.00"> cadastrado pelo</text>
+<text text-anchor="middle" x="371.97" y="-300" font-family="Helvetica,sans-Serif" font-size="10.00"> administrador</text>
+</g>
+<g id="node3" class="node">
+<title>EmManutencao</title>
+<path fill="#fffbe6" stroke="black" d="M281.97,-141C281.97,-141 199.97,-141 199.97,-141 193.97,-141 187.97,-135 187.97,-129 187.97,-129 187.97,-117 187.97,-117 187.97,-111 193.97,-105 199.97,-105 199.97,-105 281.97,-105 281.97,-105 287.97,-105 293.97,-111 293.97,-117 293.97,-117 293.97,-129 293.97,-129 293.97,-135 287.97,-141 281.97,-141"/>
+<text text-anchor="middle" x="240.97" y="-120.2" font-family="Helvetica,sans-Serif" font-size="11.00">Em manutenção</text>
+</g>
+<g id="edge2" class="edge">
+<title>Disponivel&#45;&gt;EmManutencao</title>
+<path fill="none" stroke="black" d="M293.88,-249.45C217.59,-249.51 47.22,-244.83 10.97,-203 -38.53,-145.87 93.7,-130.01 177.68,-125.64"/>
+<polygon fill="black" stroke="black" points="178.1,-129.12 187.92,-125.15 177.76,-122.13 178.1,-129.12"/>
+<text text-anchor="middle" x="95.47" y="-195" font-family="Helvetica,sans-Serif" font-size="10.00"> iniciarManutencao()</text>
+<text text-anchor="middle" x="95.47" y="-184" font-family="Helvetica,sans-Serif" font-size="10.00"> [sem observação em andamento]</text>
+<text text-anchor="middle" x="95.47" y="-173" font-family="Helvetica,sans-Serif" font-size="10.00"> / cancelar reservas do período</text>
+</g>
+<g id="node4" class="node">
+<title>Inativo</title>
+<path fill="#fffbe6" stroke="black" d="M424.97,-36C424.97,-36 394.97,-36 394.97,-36 388.97,-36 382.97,-30 382.97,-24 382.97,-24 382.97,-12 382.97,-12 382.97,-6 388.97,0 394.97,0 394.97,0 424.97,0 424.97,0 430.97,0 436.97,-6 436.97,-12 436.97,-12 436.97,-24 436.97,-24 436.97,-30 430.97,-36 424.97,-36"/>
+<text text-anchor="middle" x="409.97" y="-15.2" font-family="Helvetica,sans-Serif" font-size="11.00">Inativo</text>
+</g>
+<g id="edge4" class="edge">
+<title>Disponivel&#45;&gt;Inativo</title>
+<path fill="none" stroke="black" d="M352.67,-231.82C361.21,-223.94 370.31,-213.91 375.97,-203 402.45,-151.95 408.57,-83.52 409.82,-46.15"/>
+<polygon fill="black" stroke="black" points="413.32,-46.13 410.07,-36.04 406.33,-45.96 413.32,-46.13"/>
+<text text-anchor="middle" x="432.47" y="-120.5" font-family="Helvetica,sans-Serif" font-size="10.00"> desativar()</text>
+</g>
+<g id="edge3" class="edge">
+<title>EmManutencao&#45;&gt;Disponivel</title>
+<path fill="none" stroke="black" d="M236.71,-141.14C233.48,-158.17 231.36,-184.37 242.97,-203 252.42,-218.17 268.65,-228.59 284.61,-235.63"/>
+<polygon fill="black" stroke="black" points="283.34,-238.89 293.93,-239.39 285.97,-232.4 283.34,-238.89"/>
+<text text-anchor="middle" x="304.47" y="-189.5" font-family="Helvetica,sans-Serif" font-size="10.00"> concluirManutencao()</text>
+<text text-anchor="middle" x="304.47" y="-178.5" font-family="Helvetica,sans-Serif" font-size="10.00"> / notificar pesquisadores</text>
+</g>
+<g id="edge5" class="edge">
+<title>EmManutencao&#45;&gt;Inativo</title>
+<path fill="none" stroke="black" d="M258.69,-104.84C271.84,-92.7 290.6,-76.58 308.97,-65 329.28,-52.2 353.75,-40.96 373.52,-32.79"/>
+<polygon fill="black" stroke="black" points="374.84,-36.03 382.8,-29.04 372.22,-29.54 374.84,-36.03"/>
+<text text-anchor="middle" x="337.47" y="-68" font-family="Helvetica,sans-Serif" font-size="10.00"> desativar()</text>
+</g>
+<g id="edge6" class="edge">
+<title>Inativo&#45;&gt;Disponivel</title>
+<path fill="none" stroke="black" d="M429.93,-36.39C453.72,-59.37 488.68,-101.55 474.97,-141 463.44,-174.18 453.36,-181.01 425.97,-203 411.64,-214.51 393.95,-224.06 377.74,-231.42"/>
+<polygon fill="black" stroke="black" points="376.16,-228.29 368.4,-235.5 378.97,-234.71 376.16,-228.29"/>
+<text text-anchor="middle" x="502.47" y="-120.5" font-family="Helvetica,sans-Serif" font-size="10.00"> reativar()</text>
+</g>
+</g>
+</svg>

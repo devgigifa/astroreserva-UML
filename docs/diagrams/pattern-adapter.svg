@@ -1,0 +1,60 @@
+<svg width="354pt" height="413pt"
+ viewBox="0.00 0.00 354.00 413.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 409)">
+<title>G</title>
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-409 350,-409 350,4 -4,4"/>
+<g id="node1" class="node">
+<title>Servico</title>
+<polygon fill="white" stroke="transparent" points="63,-252 63,-332 283,-332 283,-252 63,-252"/>
+<polygon fill="none" stroke="black" points="63,-300 63,-332 283,-332 283,-300 63,-300"/>
+<text text-anchor="start" x="147.5" y="-319.8" font-family="Helvetica,sans-Serif" font-size="9.00">«interface»</text>
+<text text-anchor="start" x="132" y="-309.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="11.00">ServicoClima</text>
+<polygon fill="none" stroke="black" points="63,-276 63,-300 283,-300 283,-276 63,-276"/>
+<text text-anchor="start" x="171" y="-285.2" font-family="Helvetica,sans-Serif" font-size="11.00"> </text>
+<polygon fill="none" stroke="black" points="63,-252 63,-276 283,-276 283,-252 63,-252"/>
+<text text-anchor="start" x="69" y="-261.2" font-family="Helvetica,sans-Serif" font-size="11.00">+ obterPrevisao(p: Periodo): Previsao</text>
+</g>
+<g id="node2" class="node">
+<title>Adapter</title>
+<polygon fill="white" stroke="transparent" points="63,-131 63,-203 283,-203 283,-131 63,-131"/>
+<polygon fill="none" stroke="black" points="63,-179 63,-203 283,-203 283,-179 63,-179"/>
+<text text-anchor="start" x="131" y="-189.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="11.00">ClimaAdapter</text>
+<polygon fill="none" stroke="black" points="63,-155 63,-179 283,-179 283,-155 63,-155"/>
+<text text-anchor="start" x="69" y="-164.2" font-family="Helvetica,sans-Serif" font-size="11.00">&#45; api: ApiClimaExterna</text>
+<polygon fill="none" stroke="black" points="63,-131 63,-155 283,-155 283,-131 63,-131"/>
+<text text-anchor="start" x="69" y="-140.2" font-family="Helvetica,sans-Serif" font-size="11.00">+ obterPrevisao(p: Periodo): Previsao</text>
+</g>
+<g id="edge1" class="edge">
+<title>Servico&#45;&gt;Adapter</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M173,-241.62C173,-228.74 173,-215.12 173,-203.14"/>
+<polygon fill="none" stroke="black" points="169.5,-241.74 173,-251.74 176.5,-241.74 169.5,-241.74"/>
+</g>
+<g id="node3" class="node">
+<title>Api</title>
+<polygon fill="white" stroke="transparent" points="0,0 0,-72 346,-72 346,0 0,0"/>
+<polygon fill="none" stroke="black" points="0,-48 0,-72 346,-72 346,-48 0,-48"/>
+<text text-anchor="start" x="122" y="-58.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="11.00">ApiClimaExterna</text>
+<polygon fill="none" stroke="black" points="0,-24 0,-48 346,-48 346,-24 0,-24"/>
+<text text-anchor="start" x="171" y="-33.2" font-family="Helvetica,sans-Serif" font-size="11.00"> </text>
+<polygon fill="none" stroke="black" points="0,0 0,-24 346,-24 346,0 0,0"/>
+<text text-anchor="start" x="6" y="-9.2" font-family="Helvetica,sans-Serif" font-size="11.00">+ consultarJson(lat: double, lon: double, data: String): String</text>
+</g>
+<g id="edge2" class="edge">
+<title>Adapter&#45;&gt;Api</title>
+<path fill="none" stroke="black" d="M173,-130.75C173,-115.82 173,-98.23 173,-82.35"/>
+<polygon fill="black" stroke="black" points="173,-72.21 177.5,-82.21 173,-77.21 173,-82.21 173,-82.21 173,-82.21 173,-77.21 168.5,-82.21 173,-72.21 173,-72.21"/>
+<text text-anchor="middle" x="190" y="-99" font-family="Helvetica,sans-Serif" font-size="10.00">adapta</text>
+</g>
+<g id="node4" class="node">
+<title>Res</title>
+<polygon fill="white" stroke="transparent" points="118.5,-381 118.5,-405 227.5,-405 227.5,-381 118.5,-381"/>
+<polygon fill="none" stroke="black" points="119,-381 119,-405 228,-405 228,-381 119,-381"/>
+<text text-anchor="start" x="125" y="-391.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="11.00">ReservaService</text>
+</g>
+<g id="edge3" class="edge">
+<title>Res&#45;&gt;Servico</title>
+<path fill="none" stroke="black" d="M173,-380.64C173,-371.16 173,-356.94 173,-342.7"/>
+<polygon fill="black" stroke="black" points="173,-332.39 177.5,-342.39 173,-337.39 173,-342.39 173,-342.39 173,-342.39 173,-337.39 168.5,-342.39 173,-332.39 173,-332.39"/>
+</g>
+</g>
+</svg>

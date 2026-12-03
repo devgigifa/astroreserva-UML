@@ -1,0 +1,208 @@
+<svg width="1038pt" height="742pt"
+ viewBox="0.00 0.00 1037.50 742.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 738)">
+<title>G</title>
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-738 1033.5,-738 1033.5,4 -4,4"/>
+<g id="clust1" class="cluster">
+<title>cluster_app</title>
+<path fill="none" stroke="#666666" d="M20,-69C20,-69 730,-69 730,-69 736,-69 742,-75 742,-81 742,-81 742,-714 742,-714 742,-720 736,-726 730,-726 730,-726 20,-726 20,-726 14,-726 8,-720 8,-714 8,-714 8,-81 8,-81 8,-75 14,-69 20,-69"/>
+<text text-anchor="middle" x="375" y="-712.4" font-family="Helvetica,sans-Serif" font-size="12.00">AstroReserva</text>
+</g>
+<g id="node1" class="node">
+<title>web</title>
+<polygon fill="#fff8e1" stroke="black" points="178.5,-697 85.5,-697 85.5,-693 81.5,-693 81.5,-689 85.5,-689 85.5,-669 81.5,-669 81.5,-665 85.5,-665 85.5,-661 178.5,-661 178.5,-697"/>
+<polyline fill="none" stroke="black" points="85.5,-693 89.5,-693 89.5,-689 85.5,-689 "/>
+<polyline fill="none" stroke="black" points="85.5,-669 89.5,-669 89.5,-665 85.5,-665 "/>
+<text text-anchor="middle" x="132" y="-676.2" font-family="Helvetica,sans-Serif" font-size="11.00">Interface Web</text>
+</g>
+<g id="node2" class="node">
+<title>ctrl</title>
+<polygon fill="#fff8e1" stroke="black" points="179,-620 85,-620 85,-616 81,-616 81,-612 85,-612 85,-592 81,-592 81,-588 85,-588 85,-584 179,-584 179,-620"/>
+<polyline fill="none" stroke="black" points="85,-616 89,-616 89,-612 85,-612 "/>
+<polyline fill="none" stroke="black" points="85,-592 89,-592 89,-588 85,-588 "/>
+<text text-anchor="middle" x="132" y="-599.2" font-family="Helvetica,sans-Serif" font-size="11.00">Controladores</text>
+</g>
+<g id="edge7" class="edge">
+<title>web&#45;&gt;ctrl</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M132,-660.98C132,-651.94 132,-640.6 132,-630.35"/>
+<polygon fill="black" stroke="black" points="132,-620.21 136.5,-630.21 132,-625.21 132,-630.21 132,-630.21 132,-630.21 132,-625.21 127.5,-630.21 132,-620.21 132,-620.21"/>
+</g>
+<g id="node6" class="node">
+<title>rel</title>
+<polygon fill="#fff8e1" stroke="black" points="170,-487 36,-487 36,-483 32,-483 32,-479 36,-479 36,-459 32,-459 32,-455 36,-455 36,-451 170,-451 170,-487"/>
+<polyline fill="none" stroke="black" points="36,-483 40,-483 40,-479 36,-479 "/>
+<polyline fill="none" stroke="black" points="36,-459 40,-459 40,-455 36,-455 "/>
+<text text-anchor="middle" x="103" y="-466.2" font-family="Helvetica,sans-Serif" font-size="11.00">Serviço de Relatórios</text>
+</g>
+<g id="edge9" class="edge">
+<title>ctrl&#45;&gt;rel</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M128.21,-583.87C123.32,-561.81 114.78,-523.19 109,-497.12"/>
+<polygon fill="black" stroke="black" points="106.79,-487.13 113.35,-495.92 107.87,-492.01 108.95,-496.89 108.95,-496.89 108.95,-496.89 107.87,-492.01 104.56,-497.87 106.79,-487.13 106.79,-487.13"/>
+</g>
+<g id="node10" class="node">
+<title>IRes</title>
+<text text-anchor="middle" x="225" y="-522.6" font-family="Helvetica,sans-Serif" font-size="10.50">○ IReservas</text>
+</g>
+<g id="edge8" class="edge">
+<title>ctrl&#45;&gt;IRes</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M153.1,-583.98C165.74,-573.79 181.98,-560.7 195.83,-549.53"/>
+<polygon fill="black" stroke="black" points="203.66,-543.21 198.7,-552.99 199.77,-546.35 195.87,-549.49 195.87,-549.49 195.87,-549.49 199.77,-546.35 193.05,-545.99 203.66,-543.21 203.66,-543.21"/>
+</g>
+<g id="node3" class="node">
+<title>res</title>
+<polygon fill="#fff8e1" stroke="black" points="317.5,-431 188.5,-431 188.5,-427 184.5,-427 184.5,-423 188.5,-423 188.5,-403 184.5,-403 184.5,-399 188.5,-399 188.5,-395 317.5,-395 317.5,-431"/>
+<polyline fill="none" stroke="black" points="188.5,-427 192.5,-427 192.5,-423 188.5,-423 "/>
+<polyline fill="none" stroke="black" points="188.5,-403 192.5,-403 192.5,-399 188.5,-399 "/>
+<text text-anchor="middle" x="253" y="-410.2" font-family="Helvetica,sans-Serif" font-size="11.00">Serviço de Reservas</text>
+</g>
+<g id="node11" class="node">
+<title>IEq</title>
+<text text-anchor="middle" x="328" y="-333.6" font-family="Helvetica,sans-Serif" font-size="10.50">○ IEquipamentos</text>
+</g>
+<g id="edge10" class="edge">
+<title>res&#45;&gt;IEq</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M270.02,-394.98C279.92,-385.08 292.57,-372.43 303.53,-361.47"/>
+<polygon fill="black" stroke="black" points="310.79,-354.21 306.9,-364.46 307.25,-357.75 303.72,-361.28 303.72,-361.28 303.72,-361.28 307.25,-357.75 300.54,-358.1 310.79,-354.21 310.79,-354.21"/>
+</g>
+<g id="node12" class="node">
+<title>INot</title>
+<text text-anchor="middle" x="144" y="-333.6" font-family="Helvetica,sans-Serif" font-size="10.50">○ INotificador</text>
+</g>
+<g id="edge13" class="edge">
+<title>res&#45;&gt;INot</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M228.27,-394.98C213.18,-384.6 193.71,-371.2 177.29,-359.9"/>
+<polygon fill="black" stroke="black" points="169.01,-354.21 179.8,-356.17 173.13,-357.05 177.25,-359.88 177.25,-359.88 177.25,-359.88 173.13,-357.05 174.7,-363.59 169.01,-354.21 169.01,-354.21"/>
+</g>
+<g id="node13" class="node">
+<title>ICli</title>
+<text text-anchor="middle" x="628" y="-333.6" font-family="Helvetica,sans-Serif" font-size="10.50">○ IClima</text>
+</g>
+<g id="edge11" class="edge">
+<title>res&#45;&gt;ICli</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M317.89,-399.02C395.1,-383.58 521.69,-358.26 586.67,-345.27"/>
+<polygon fill="black" stroke="black" points="596.55,-343.29 587.63,-349.66 591.65,-344.27 586.75,-345.25 586.75,-345.25 586.75,-345.25 591.65,-344.27 585.87,-340.84 596.55,-343.29 596.55,-343.29"/>
+</g>
+<g id="node14" class="node">
+<title>ICat</title>
+<text text-anchor="middle" x="483" y="-333.6" font-family="Helvetica,sans-Serif" font-size="10.50">○ ICatalogo</text>
+</g>
+<g id="edge12" class="edge">
+<title>res&#45;&gt;ICat</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M305.19,-394.98C343.52,-382.48 395.27,-365.61 433.05,-353.29"/>
+<polygon fill="black" stroke="black" points="442.83,-350.1 434.72,-357.48 438.07,-351.65 433.32,-353.2 433.32,-353.2 433.32,-353.2 438.07,-351.65 431.93,-348.92 442.83,-350.1 442.83,-350.1"/>
+</g>
+<g id="node15" class="node">
+<title>IRepo</title>
+<text text-anchor="middle" x="229" y="-169.6" font-family="Helvetica,sans-Serif" font-size="10.50">○ IRepositorio</text>
+</g>
+<g id="edge14" class="edge">
+<title>res&#45;&gt;IRepo</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M251.27,-394.81C247.15,-353.73 236.69,-249.58 231.71,-200.02"/>
+<polygon fill="black" stroke="black" points="230.71,-190.03 236.19,-199.53 231.21,-195.01 231.71,-199.98 231.71,-199.98 231.71,-199.98 231.21,-195.01 227.23,-200.43 230.71,-190.03 230.71,-190.03"/>
+</g>
+<g id="node4" class="node">
+<title>equip</title>
+<polygon fill="#fff8e1" stroke="black" points="418,-277 262,-277 262,-273 258,-273 258,-269 262,-269 262,-249 258,-249 258,-245 262,-245 262,-241 418,-241 418,-277"/>
+<polyline fill="none" stroke="black" points="262,-273 266,-273 266,-269 262,-269 "/>
+<polyline fill="none" stroke="black" points="262,-249 266,-249 266,-245 262,-245 "/>
+<text text-anchor="middle" x="340" y="-256.2" font-family="Helvetica,sans-Serif" font-size="11.00">Serviço de Equipamentos</text>
+</g>
+<g id="edge15" class="edge">
+<title>equip&#45;&gt;IRepo</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M317.54,-240.8C300.84,-228.01 277.86,-210.42 259.5,-196.36"/>
+<polygon fill="black" stroke="black" points="251.43,-190.18 262.1,-192.68 255.4,-193.22 259.37,-196.26 259.37,-196.26 259.37,-196.26 255.4,-193.22 256.63,-199.83 251.43,-190.18 251.43,-190.18"/>
+</g>
+<g id="node5" class="node">
+<title>notif</title>
+<polygon fill="#fff8e1" stroke="black" points="196,-277 50,-277 50,-273 46,-273 46,-269 50,-269 50,-249 46,-249 46,-245 50,-245 50,-241 196,-241 196,-277"/>
+<polyline fill="none" stroke="black" points="50,-273 54,-273 54,-269 50,-269 "/>
+<polyline fill="none" stroke="black" points="50,-249 54,-249 54,-245 50,-245 "/>
+<text text-anchor="middle" x="123" y="-256.2" font-family="Helvetica,sans-Serif" font-size="11.00">Serviço de Notificações</text>
+</g>
+<g id="edge16" class="edge">
+<title>rel&#45;&gt;IRepo</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M71.95,-450.97C47.32,-434.95 17,-408.43 17,-375 17,-375 17,-375 17,-258 17,-190.76 110,-175.3 172.81,-172.53"/>
+<polygon fill="black" stroke="black" points="183,-172.18 173.16,-177.02 178,-172.35 173.01,-172.52 173.01,-172.52 173.01,-172.52 178,-172.35 172.85,-168.03 183,-172.18 183,-172.18"/>
+</g>
+<g id="node7" class="node">
+<title>repo</title>
+<polygon fill="#fff8e1" stroke="black" points="271.5,-113 186.5,-113 186.5,-109 182.5,-109 182.5,-105 186.5,-105 186.5,-85 182.5,-85 182.5,-81 186.5,-81 186.5,-77 271.5,-77 271.5,-113"/>
+<polyline fill="none" stroke="black" points="186.5,-109 190.5,-109 190.5,-105 186.5,-105 "/>
+<polyline fill="none" stroke="black" points="186.5,-85 190.5,-85 190.5,-81 186.5,-81 "/>
+<text text-anchor="middle" x="229" y="-92.2" font-family="Helvetica,sans-Serif" font-size="11.00">Repositórios</text>
+</g>
+<g id="node16" class="node">
+<title>bd</title>
+<path fill="#e8f0fe" stroke="black" d="M282,-32.73C282,-34.53 258.24,-36 229,-36 199.76,-36 176,-34.53 176,-32.73 176,-32.73 176,-3.27 176,-3.27 176,-1.47 199.76,0 229,0 258.24,0 282,-1.47 282,-3.27 282,-3.27 282,-32.73 282,-32.73"/>
+<path fill="none" stroke="black" d="M282,-32.73C282,-30.92 258.24,-29.45 229,-29.45 199.76,-29.45 176,-30.92 176,-32.73"/>
+<text text-anchor="middle" x="229" y="-15.2" font-family="Helvetica,sans-Serif" font-size="11.00">Banco de Dados</text>
+</g>
+<g id="edge17" class="edge">
+<title>repo&#45;&gt;bd</title>
+<path fill="none" stroke="black" d="M229,-76.98C229,-67.94 229,-56.6 229,-46.35"/>
+<polygon fill="black" stroke="black" points="232.5,-46.21 229,-36.21 225.5,-46.21 232.5,-46.21"/>
+</g>
+<g id="node8" class="node">
+<title>cat</title>
+<polygon fill="#fff8e1" stroke="black" points="576,-277 450,-277 450,-273 446,-273 446,-269 450,-269 450,-249 446,-249 446,-245 450,-245 450,-241 576,-241 576,-277"/>
+<polyline fill="none" stroke="black" points="450,-273 454,-273 454,-269 450,-269 "/>
+<polyline fill="none" stroke="black" points="450,-249 454,-249 454,-245 450,-245 "/>
+<text text-anchor="middle" x="513" y="-256.2" font-family="Helvetica,sans-Serif" font-size="11.00">Módulo de Catálogo</text>
+</g>
+<g id="node18" class="node">
+<title>ext2</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M876,-190C876,-190 762,-190 762,-190 756,-190 750,-184 750,-178 750,-178 750,-166 750,-166 750,-160 756,-154 762,-154 762,-154 876,-154 876,-154 882,-154 888,-160 888,-166 888,-166 888,-178 888,-178 888,-184 882,-190 876,-190"/>
+<text text-anchor="middle" x="819" y="-175.2" font-family="Helvetica,sans-Serif" font-size="11.00">«externo»</text>
+<text text-anchor="middle" x="819" y="-163.2" font-family="Helvetica,sans-Serif" font-size="11.00">Catálogo Astronômico</text>
+</g>
+<g id="edge19" class="edge">
+<title>cat&#45;&gt;ext2</title>
+<path fill="none" stroke="black" d="M574.56,-240.9C624.56,-227.01 695.16,-207.4 747.63,-192.82"/>
+<polygon fill="black" stroke="black" points="748.84,-196.12 757.54,-190.07 746.97,-189.38 748.84,-196.12"/>
+<text text-anchor="middle" x="701.5" y="-213" font-family="Helvetica,sans-Serif" font-size="10.00"> HTTPS</text>
+</g>
+<g id="node9" class="node">
+<title>clima</title>
+<polygon fill="#fff8e1" stroke="black" points="733.5,-277 608.5,-277 608.5,-273 604.5,-273 604.5,-269 608.5,-269 608.5,-249 604.5,-249 604.5,-245 608.5,-245 608.5,-241 733.5,-241 733.5,-277"/>
+<polyline fill="none" stroke="black" points="608.5,-273 612.5,-273 612.5,-269 608.5,-269 "/>
+<polyline fill="none" stroke="black" points="608.5,-249 612.5,-249 612.5,-245 608.5,-245 "/>
+<text text-anchor="middle" x="671" y="-256.2" font-family="Helvetica,sans-Serif" font-size="11.00">Adaptador de Clima</text>
+</g>
+<g id="node17" class="node">
+<title>ext1</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M1017.5,-190C1017.5,-190 932.5,-190 932.5,-190 926.5,-190 920.5,-184 920.5,-178 920.5,-178 920.5,-166 920.5,-166 920.5,-160 926.5,-154 932.5,-154 932.5,-154 1017.5,-154 1017.5,-154 1023.5,-154 1029.5,-160 1029.5,-166 1029.5,-166 1029.5,-178 1029.5,-178 1029.5,-184 1023.5,-190 1017.5,-190"/>
+<text text-anchor="middle" x="975" y="-175.2" font-family="Helvetica,sans-Serif" font-size="11.00">«externo»</text>
+<text text-anchor="middle" x="975" y="-163.2" font-family="Helvetica,sans-Serif" font-size="11.00">Serviço de Clima</text>
+</g>
+<g id="edge18" class="edge">
+<title>clima&#45;&gt;ext1</title>
+<path fill="none" stroke="black" d="M733.74,-249.26C771.41,-243.17 820.01,-233.83 862,-221 885.33,-213.87 910.39,-203.52 930.97,-194.25"/>
+<polygon fill="black" stroke="black" points="932.45,-197.43 940.09,-190.09 929.54,-191.06 932.45,-197.43"/>
+<text text-anchor="middle" x="907.5" y="-213" font-family="Helvetica,sans-Serif" font-size="10.00"> HTTPS</text>
+</g>
+<g id="edge1" class="edge">
+<title>IRes&#45;&gt;res</title>
+<path fill="none" stroke="black" d="M229.38,-506.81C234.64,-486.15 243.41,-451.68 248.66,-431.07"/>
+</g>
+<g id="edge2" class="edge">
+<title>IEq&#45;&gt;equip</title>
+<path fill="none" stroke="black" d="M330.72,-317.98C332.67,-305.79 335.29,-289.44 337.25,-277.21"/>
+</g>
+<g id="edge3" class="edge">
+<title>INot&#45;&gt;notif</title>
+<path fill="none" stroke="black" d="M139.23,-317.98C135.82,-305.79 131.24,-289.44 127.82,-277.21"/>
+</g>
+<g id="edge4" class="edge">
+<title>ICli&#45;&gt;clima</title>
+<path fill="none" stroke="black" d="M637.76,-317.98C644.75,-305.79 654.12,-289.44 661.13,-277.21"/>
+</g>
+<g id="edge5" class="edge">
+<title>ICat&#45;&gt;cat</title>
+<path fill="none" stroke="black" d="M489.81,-317.98C494.68,-305.79 501.22,-289.44 506.12,-277.21"/>
+</g>
+<g id="edge6" class="edge">
+<title>IRepo&#45;&gt;repo</title>
+<path fill="none" stroke="black" d="M229,-153.98C229,-141.79 229,-125.44 229,-113.21"/>
+</g>
+</g>
+</svg>

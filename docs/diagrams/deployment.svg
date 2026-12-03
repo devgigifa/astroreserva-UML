@@ -1,0 +1,99 @@
+<svg width="771pt" height="294pt"
+ viewBox="0.00 0.00 770.50 294.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 290)">
+<title>G</title>
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-290 766.5,-290 766.5,4 -4,4"/>
+<g id="clust1" class="cluster">
+<title>cluster_disp</title>
+<path fill="#f2f2f2" stroke="#666666" d="M12,-63C12,-63 173,-63 173,-63 179,-63 185,-69 185,-75 185,-75 185,-187 185,-187 185,-193 179,-199 173,-199 173,-199 12,-199 12,-199 6,-199 0,-193 0,-187 0,-187 0,-75 0,-75 0,-69 6,-63 12,-63"/>
+<text text-anchor="middle" x="92.5" y="-185.4" font-family="Helvetica,sans-Serif" font-size="12.00">«dispositivo»</text>
+<text text-anchor="middle" x="92.5" y="-172.4" font-family="Helvetica,sans-Serif" font-size="12.00">Dispositivo do usuário</text>
+</g>
+<g id="clust2" class="cluster">
+<title>cluster_nav</title>
+<path fill="#ffffff" stroke="#888888" d="M20,-71C20,-71 165,-71 165,-71 171,-71 177,-77 177,-83 177,-83 177,-145 177,-145 177,-151 171,-157 165,-157 165,-157 20,-157 20,-157 14,-157 8,-151 8,-145 8,-145 8,-83 8,-83 8,-77 14,-71 20,-71"/>
+<text text-anchor="middle" x="92.5" y="-143.4" font-family="Helvetica,sans-Serif" font-size="12.00">«ambiente de execução»</text>
+<text text-anchor="middle" x="92.5" y="-130.4" font-family="Helvetica,sans-Serif" font-size="12.00">Navegador</text>
+</g>
+<g id="clust3" class="cluster">
+<title>cluster_app</title>
+<path fill="#f2f2f2" stroke="#666666" d="M288,-63C288,-63 449,-63 449,-63 455,-63 461,-69 461,-75 461,-75 461,-187 461,-187 461,-193 455,-199 449,-199 449,-199 288,-199 288,-199 282,-199 276,-193 276,-187 276,-187 276,-75 276,-75 276,-69 282,-63 288,-63"/>
+<text text-anchor="middle" x="368.5" y="-185.4" font-family="Helvetica,sans-Serif" font-size="12.00">«dispositivo»</text>
+<text text-anchor="middle" x="368.5" y="-172.4" font-family="Helvetica,sans-Serif" font-size="12.00">Servidor de Aplicação</text>
+</g>
+<g id="clust4" class="cluster">
+<title>cluster_php</title>
+<path fill="#ffffff" stroke="#888888" d="M296,-71C296,-71 441,-71 441,-71 447,-71 453,-77 453,-83 453,-83 453,-145 453,-145 453,-151 447,-157 441,-157 441,-157 296,-157 296,-157 290,-157 284,-151 284,-145 284,-145 284,-83 284,-83 284,-77 290,-71 296,-71"/>
+<text text-anchor="middle" x="368.5" y="-143.4" font-family="Helvetica,sans-Serif" font-size="12.00">«ambiente de execução»</text>
+<text text-anchor="middle" x="368.5" y="-130.4" font-family="Helvetica,sans-Serif" font-size="12.00">Servidor Web com PHP</text>
+</g>
+<g id="clust5" class="cluster">
+<title>cluster_dbs</title>
+<path fill="#f2f2f2" stroke="#666666" d="M587.5,-142C587.5,-142 750.5,-142 750.5,-142 756.5,-142 762.5,-148 762.5,-154 762.5,-154 762.5,-266 762.5,-266 762.5,-272 756.5,-278 750.5,-278 750.5,-278 587.5,-278 587.5,-278 581.5,-278 575.5,-272 575.5,-266 575.5,-266 575.5,-154 575.5,-154 575.5,-148 581.5,-142 587.5,-142"/>
+<text text-anchor="middle" x="669" y="-264.4" font-family="Helvetica,sans-Serif" font-size="12.00">«dispositivo»</text>
+<text text-anchor="middle" x="669" y="-251.4" font-family="Helvetica,sans-Serif" font-size="12.00">Servidor de Banco de Dados</text>
+</g>
+<g id="clust6" class="cluster">
+<title>cluster_mysql</title>
+<path fill="#ffffff" stroke="#888888" d="M596.5,-150C596.5,-150 741.5,-150 741.5,-150 747.5,-150 753.5,-156 753.5,-162 753.5,-162 753.5,-224 753.5,-224 753.5,-230 747.5,-236 741.5,-236 741.5,-236 596.5,-236 596.5,-236 590.5,-236 584.5,-230 584.5,-224 584.5,-224 584.5,-162 584.5,-162 584.5,-156 590.5,-150 596.5,-150"/>
+<text text-anchor="middle" x="669" y="-222.4" font-family="Helvetica,sans-Serif" font-size="12.00">«ambiente de execução»</text>
+<text text-anchor="middle" x="669" y="-209.4" font-family="Helvetica,sans-Serif" font-size="12.00">MySQL</text>
+</g>
+<g id="node1" class="node">
+<title>ui</title>
+<polygon fill="#fff8e1" stroke="black" points="137,-115 41,-115 41,-79 143,-79 143,-109 137,-115"/>
+<polyline fill="none" stroke="black" points="137,-115 137,-109 "/>
+<polyline fill="none" stroke="black" points="143,-109 137,-109 "/>
+<text text-anchor="middle" x="92" y="-100.2" font-family="Helvetica,sans-Serif" font-size="11.00">Interface Web</text>
+<text text-anchor="middle" x="92" y="-88.2" font-family="Helvetica,sans-Serif" font-size="11.00">(HTML, CSS, JS)</text>
+</g>
+<g id="node2" class="node">
+<title>appart</title>
+<polygon fill="#fff8e1" stroke="black" points="418,-115 313,-115 313,-79 424,-79 424,-109 418,-115"/>
+<polyline fill="none" stroke="black" points="418,-115 418,-109 "/>
+<polyline fill="none" stroke="black" points="424,-109 418,-109 "/>
+<text text-anchor="middle" x="368.5" y="-94.2" font-family="Helvetica,sans-Serif" font-size="11.00">astroreserva&#45;app</text>
+</g>
+<g id="edge1" class="edge">
+<title>ui&#45;&gt;appart</title>
+<path fill="none" stroke="black" d="M185,-97C214.31,-97 246.72,-97 276,-97"/>
+<text text-anchor="middle" x="230.5" y="-100.6" font-family="Helvetica,sans-Serif" font-size="10.50"> HTTPS</text>
+</g>
+<g id="node3" class="node">
+<title>db</title>
+<polygon fill="#fff8e1" stroke="black" points="716.5,-194 615.5,-194 615.5,-158 722.5,-158 722.5,-188 716.5,-194"/>
+<polyline fill="none" stroke="black" points="716.5,-194 716.5,-188 "/>
+<polyline fill="none" stroke="black" points="722.5,-188 716.5,-188 "/>
+<text text-anchor="middle" x="669" y="-173.2" font-family="Helvetica,sans-Serif" font-size="11.00">astroreserva.sql</text>
+</g>
+<g id="edge2" class="edge">
+<title>appart&#45;&gt;db</title>
+<path fill="none" stroke="black" d="M461,-121.22C497.33,-130.83 539.07,-141.88 575.5,-151.52"/>
+<text text-anchor="middle" x="506.5" y="-139.6" font-family="Helvetica,sans-Serif" font-size="10.50"> TCP/IP</text>
+</g>
+<g id="node4" class="node">
+<title>clima</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M711.5,-115C711.5,-115 626.5,-115 626.5,-115 620.5,-115 614.5,-109 614.5,-103 614.5,-103 614.5,-91 614.5,-91 614.5,-85 620.5,-79 626.5,-79 626.5,-79 711.5,-79 711.5,-79 717.5,-79 723.5,-85 723.5,-91 723.5,-91 723.5,-103 723.5,-103 723.5,-109 717.5,-115 711.5,-115"/>
+<text text-anchor="middle" x="669" y="-100.2" font-family="Helvetica,sans-Serif" font-size="11.00">«externo»</text>
+<text text-anchor="middle" x="669" y="-88.2" font-family="Helvetica,sans-Serif" font-size="11.00">Serviço de Clima</text>
+</g>
+<g id="edge3" class="edge">
+<title>appart&#45;&gt;clima</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M461,-97C507.38,-97 562.57,-97 604.29,-97"/>
+<polygon fill="black" stroke="black" points="614.35,-97 604.35,-101.5 609.35,-97 604.35,-97 604.35,-97 604.35,-97 609.35,-97 604.35,-92.5 614.35,-97 614.35,-97"/>
+<text text-anchor="middle" x="506.5" y="-100.6" font-family="Helvetica,sans-Serif" font-size="10.50"> HTTPS</text>
+</g>
+<g id="node5" class="node">
+<title>cat</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M726,-36C726,-36 612,-36 612,-36 606,-36 600,-30 600,-24 600,-24 600,-12 600,-12 600,-6 606,0 612,0 612,0 726,0 726,0 732,0 738,-6 738,-12 738,-12 738,-24 738,-24 738,-30 732,-36 726,-36"/>
+<text text-anchor="middle" x="669" y="-21.2" font-family="Helvetica,sans-Serif" font-size="11.00">«externo»</text>
+<text text-anchor="middle" x="669" y="-9.2" font-family="Helvetica,sans-Serif" font-size="11.00">Catálogo Astronômico</text>
+</g>
+<g id="edge4" class="edge">
+<title>appart&#45;&gt;cat</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M461,-72.78C502.29,-61.86 550.56,-49.08 590.1,-38.62"/>
+<polygon fill="black" stroke="black" points="599.97,-36 591.46,-42.91 595.14,-37.28 590.31,-38.56 590.31,-38.56 590.31,-38.56 595.14,-37.28 589.16,-34.21 599.97,-36 599.97,-36"/>
+<text text-anchor="middle" x="506.5" y="-67.6" font-family="Helvetica,sans-Serif" font-size="10.50"> HTTPS</text>
+</g>
+</g>
+</svg>

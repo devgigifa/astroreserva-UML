@@ -1,0 +1,225 @@
+<svg width="671pt" height="1023pt"
+ viewBox="0.00 0.00 671.00 1023.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 1019)">
+<title>G</title>
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-1019 667,-1019 667,4 -4,4"/>
+<g id="clust1" class="cluster">
+<title>cluster_p</title>
+<polygon fill="#eef5ff" stroke="#9bb7e0" points="8,-181 8,-977 178,-977 178,-181 8,-181"/>
+<text text-anchor="middle" x="93" y="-963.4" font-family="Helvetica,sans-Serif" font-size="12.00">Pesquisador</text>
+</g>
+<g id="clust2" class="cluster">
+<title>cluster_s</title>
+<polygon fill="#f3fbf0" stroke="#9fcf93" points="186,-46 186,-888 508,-888 508,-46 186,-46"/>
+<text text-anchor="middle" x="347" y="-874.4" font-family="Helvetica,sans-Serif" font-size="12.00">Sistema</text>
+</g>
+<g id="clust3" class="cluster">
+<title>cluster_c</title>
+<polygon fill="#fff7ea" stroke="#e0b877" points="529,-758 529,-831 655,-831 655,-758 529,-758"/>
+<text text-anchor="middle" x="592" y="-817.4" font-family="Helvetica,sans-Serif" font-size="12.00">Serviço de Clima</text>
+</g>
+<g id="node1" class="node">
+<title>ini</title>
+<ellipse fill="black" stroke="black" cx="95" cy="-1008" rx="7" ry="7"/>
+</g>
+<g id="node3" class="node">
+<title>A1</title>
+<path fill="white" stroke="black" d="M158,-948C158,-948 32,-948 32,-948 26,-948 20,-942 20,-936 20,-936 20,-924 20,-924 20,-918 26,-912 32,-912 32,-912 158,-912 158,-912 164,-912 170,-918 170,-924 170,-924 170,-936 170,-936 170,-942 164,-948 158,-948"/>
+<text text-anchor="middle" x="95" y="-933.2" font-family="Helvetica,sans-Serif" font-size="11.00">Informa telescópio,</text>
+<text text-anchor="middle" x="95" y="-921.2" font-family="Helvetica,sans-Serif" font-size="11.00">período e objeto celeste</text>
+</g>
+<g id="edge1" class="edge">
+<title>ini&#45;&gt;A1</title>
+<path fill="none" stroke="black" d="M95,-1000.78C95,-991.56 95,-973.71 95,-958.37"/>
+<polygon fill="black" stroke="black" points="98.5,-958.29 95,-948.29 91.5,-958.29 98.5,-958.29"/>
+</g>
+<g id="node2" class="node">
+<title>fim</title>
+<ellipse fill="black" stroke="black" cx="277" cy="-11" rx="7" ry="7"/>
+<ellipse fill="none" stroke="black" cx="277" cy="-11" rx="11" ry="11"/>
+</g>
+<g id="node7" class="node">
+<title>F1</title>
+<polygon fill="black" stroke="black" points="433.5,-859 260.5,-859 260.5,-855 433.5,-855 433.5,-859"/>
+</g>
+<g id="edge2" class="edge">
+<title>A1&#45;&gt;F1</title>
+<path fill="none" stroke="black" d="M167.08,-911.97C195.26,-904.99 227.76,-896.56 257,-888 284.98,-879.81 317.3,-868.6 334.58,-862.46"/>
+<polygon fill="black" stroke="black" points="335.99,-865.68 344.22,-859.01 333.63,-859.09 335.99,-865.68"/>
+</g>
+<g id="node4" class="node">
+<title>A2</title>
+<path fill="white" stroke="black" d="M120,-397C120,-397 28,-397 28,-397 22,-397 16,-391 16,-385 16,-385 16,-373 16,-373 16,-367 22,-361 28,-361 28,-361 120,-361 120,-361 126,-361 132,-367 132,-373 132,-373 132,-385 132,-385 132,-391 126,-397 120,-397"/>
+<text text-anchor="middle" x="74" y="-376.2" font-family="Helvetica,sans-Serif" font-size="11.00">Avalia o resultado</text>
+</g>
+<g id="node5" class="node">
+<title>D3</title>
+<path fill="white" stroke="black" d="M80.27,-324.63C80.27,-324.63 37.73,-303.37 37.73,-303.37 32.37,-300.68 32.37,-295.32 37.73,-292.63 37.73,-292.63 80.27,-271.37 80.27,-271.37 85.63,-268.68 96.37,-268.68 101.73,-271.37 101.73,-271.37 144.27,-292.63 144.27,-292.63 149.63,-295.32 149.63,-300.68 144.27,-303.37 144.27,-303.37 101.73,-324.63 101.73,-324.63 96.37,-327.32 85.63,-327.32 80.27,-324.63"/>
+<text text-anchor="middle" x="91" y="-301.2" font-family="Helvetica,sans-Serif" font-size="11.00">Trocar o</text>
+<text text-anchor="middle" x="91" y="-289.2" font-family="Helvetica,sans-Serif" font-size="11.00">período?</text>
+</g>
+<g id="edge16" class="edge">
+<title>A2&#45;&gt;D3</title>
+<path fill="none" stroke="black" d="M77.69,-360.86C79.19,-353.89 80.99,-345.54 82.77,-337.26"/>
+<polygon fill="black" stroke="black" points="86.23,-337.8 84.91,-327.29 79.39,-336.33 86.23,-337.8"/>
+</g>
+<g id="edge17" class="edge">
+<title>D3&#45;&gt;A1</title>
+<path fill="none" stroke="black" d="M116.12,-317.54C128.88,-328.57 143.11,-343.75 150,-361 155.94,-375.86 150.36,-381 150,-397 146.56,-551.85 144.52,-739.35 126,-831 121,-855.73 112.07,-883.03 105.08,-902.52"/>
+<polygon fill="black" stroke="black" points="101.78,-901.35 101.62,-911.95 108.35,-903.76 101.78,-901.35"/>
+<text text-anchor="middle" x="154" y="-664.5" font-family="Helvetica,sans-Serif" font-size="10.00"> sim</text>
+</g>
+<g id="node6" class="node">
+<title>A3</title>
+<path fill="white" stroke="black" d="M151,-225C151,-225 53,-225 53,-225 47,-225 41,-219 41,-213 41,-213 41,-201 41,-201 41,-195 47,-189 53,-189 53,-189 151,-189 151,-189 157,-189 163,-195 163,-201 163,-201 163,-213 163,-213 163,-219 157,-225 151,-225"/>
+<text text-anchor="middle" x="102" y="-204.2" font-family="Helvetica,sans-Serif" font-size="11.00">Confirma a reserva</text>
+</g>
+<g id="edge18" class="edge">
+<title>D3&#45;&gt;A3</title>
+<path fill="none" stroke="black" d="M94.66,-267.36C95.95,-256.93 97.39,-245.27 98.66,-235.06"/>
+<polygon fill="black" stroke="black" points="102.14,-235.41 99.89,-225.06 95.19,-234.55 102.14,-235.41"/>
+<text text-anchor="middle" x="108" y="-243" font-family="Helvetica,sans-Serif" font-size="10.00"> não</text>
+</g>
+<g id="node15" class="node">
+<title>B3</title>
+<path fill="white" stroke="black" d="M347.5,-157C347.5,-157 206.5,-157 206.5,-157 200.5,-157 194.5,-151 194.5,-145 194.5,-145 194.5,-133 194.5,-133 194.5,-127 200.5,-121 206.5,-121 206.5,-121 347.5,-121 347.5,-121 353.5,-121 359.5,-127 359.5,-133 359.5,-133 359.5,-145 359.5,-145 359.5,-151 353.5,-157 347.5,-157"/>
+<text text-anchor="middle" x="277" y="-142.2" font-family="Helvetica,sans-Serif" font-size="11.00">Cria Reserva CONFIRMADA</text>
+<text text-anchor="middle" x="277" y="-130.2" font-family="Helvetica,sans-Serif" font-size="11.00">e Observação AGENDADA</text>
+</g>
+<g id="edge19" class="edge">
+<title>A3&#45;&gt;B3</title>
+<path fill="none" stroke="black" d="M147.52,-188.83C170.31,-180.24 198.07,-169.77 222.04,-160.73"/>
+<polygon fill="black" stroke="black" points="223.58,-163.89 231.71,-157.08 221.11,-157.34 223.58,-163.89"/>
+</g>
+<g id="node8" class="node">
+<title>B1</title>
+<path fill="white" stroke="black" d="M325.5,-802C325.5,-802 206.5,-802 206.5,-802 200.5,-802 194.5,-796 194.5,-790 194.5,-790 194.5,-778 194.5,-778 194.5,-772 200.5,-766 206.5,-766 206.5,-766 325.5,-766 325.5,-766 331.5,-766 337.5,-772 337.5,-778 337.5,-778 337.5,-790 337.5,-790 337.5,-796 331.5,-802 325.5,-802"/>
+<text text-anchor="middle" x="266" y="-787.2" font-family="Helvetica,sans-Serif" font-size="11.00">Verifica disponibilidade</text>
+<text text-anchor="middle" x="266" y="-775.2" font-family="Helvetica,sans-Serif" font-size="11.00">(RD01, RD02)</text>
+</g>
+<g id="edge3" class="edge">
+<title>F1&#45;&gt;B1</title>
+<path fill="none" stroke="black" d="M345.85,-855C340.13,-849.97 314.02,-827.1 293.2,-808.84"/>
+<polygon fill="black" stroke="black" points="295.36,-806.08 285.53,-802.12 290.74,-811.34 295.36,-806.08"/>
+</g>
+<g id="node9" class="node">
+<title>B2</title>
+<path fill="white" stroke="black" d="M488,-802C488,-802 386,-802 386,-802 380,-802 374,-796 374,-790 374,-790 374,-778 374,-778 374,-772 380,-766 386,-766 386,-766 488,-766 488,-766 494,-766 500,-772 500,-778 500,-778 500,-790 500,-790 500,-796 494,-802 488,-802"/>
+<text text-anchor="middle" x="437" y="-787.2" font-family="Helvetica,sans-Serif" font-size="11.00">Consulta catálogo e</text>
+<text text-anchor="middle" x="437" y="-775.2" font-family="Helvetica,sans-Serif" font-size="11.00">visibilidade (RD03)</text>
+</g>
+<g id="edge4" class="edge">
+<title>F1&#45;&gt;B2</title>
+<path fill="none" stroke="black" d="M351.28,-854.97C358.95,-852.99 375.33,-848.1 387,-840 398.79,-831.81 409.78,-820.35 418.43,-810.01"/>
+<polygon fill="black" stroke="black" points="421.3,-812.03 424.84,-802.04 415.85,-807.64 421.3,-812.03"/>
+</g>
+<g id="node17" class="node">
+<title>C1</title>
+<path fill="white" stroke="black" d="M635.5,-802C635.5,-802 548.5,-802 548.5,-802 542.5,-802 536.5,-796 536.5,-790 536.5,-790 536.5,-778 536.5,-778 536.5,-772 542.5,-766 548.5,-766 548.5,-766 635.5,-766 635.5,-766 641.5,-766 647.5,-772 647.5,-778 647.5,-778 647.5,-790 647.5,-790 647.5,-796 641.5,-802 635.5,-802"/>
+<text text-anchor="middle" x="592" y="-787.2" font-family="Helvetica,sans-Serif" font-size="11.00">Retorna previsão</text>
+<text text-anchor="middle" x="592" y="-775.2" font-family="Helvetica,sans-Serif" font-size="11.00">do tempo</text>
+</g>
+<g id="edge5" class="edge">
+<title>F1&#45;&gt;C1</title>
+<path fill="none" stroke="black" d="M367.55,-855C409.74,-852.66 504.56,-845.86 533,-831 544.6,-824.94 556.21,-816.52 566.03,-808.54"/>
+<polygon fill="black" stroke="black" points="568.4,-811.11 573.81,-802 563.9,-805.75 568.4,-811.11"/>
+</g>
+<g id="node10" class="node">
+<title>J1</title>
+<polygon fill="black" stroke="black" points="493.5,-734 320.5,-734 320.5,-730 493.5,-730 493.5,-734"/>
+</g>
+<g id="edge6" class="edge">
+<title>B1&#45;&gt;J1</title>
+<path fill="none" stroke="black" d="M314.13,-765.93C342.65,-755.82 376.62,-743.77 394.53,-737.42"/>
+<polygon fill="black" stroke="black" points="395.83,-740.67 404.09,-734.03 393.49,-734.08 395.83,-740.67"/>
+</g>
+<g id="edge7" class="edge">
+<title>B2&#45;&gt;J1</title>
+<path fill="none" stroke="black" d="M427.12,-766C423.92,-760.55 420.34,-754.5 417,-749 415.83,-747.07 414.56,-745.01 413.34,-743.05"/>
+<polygon fill="black" stroke="black" points="416.24,-741.09 407.95,-734.49 410.32,-744.82 416.24,-741.09"/>
+</g>
+<g id="node11" class="node">
+<title>D1</title>
+<path fill="white" stroke="black" d="M377.47,-695.68C377.47,-695.68 289.53,-670.32 289.53,-670.32 283.77,-668.66 283.77,-665.34 289.53,-663.68 289.53,-663.68 377.47,-638.32 377.47,-638.32 383.23,-636.66 394.77,-636.66 400.53,-638.32 400.53,-638.32 488.47,-663.68 488.47,-663.68 494.23,-665.34 494.23,-668.66 488.47,-670.32 488.47,-670.32 400.53,-695.68 400.53,-695.68 394.77,-697.34 383.23,-697.34 377.47,-695.68"/>
+<text text-anchor="middle" x="389" y="-670.2" font-family="Helvetica,sans-Serif" font-size="11.00">Telescópio livre e</text>
+<text text-anchor="middle" x="389" y="-658.2" font-family="Helvetica,sans-Serif" font-size="11.00">objeto visível?</text>
+</g>
+<g id="edge9" class="edge">
+<title>J1&#45;&gt;D1</title>
+<path fill="none" stroke="black" d="M406.69,-729.91C405.79,-726.78 403.1,-717.34 400.07,-706.74"/>
+<polygon fill="black" stroke="black" points="403.35,-705.49 397.24,-696.83 396.62,-707.41 403.35,-705.49"/>
+</g>
+<g id="node12" class="node">
+<title>D2</title>
+<path fill="white" stroke="black" d="M276.64,-590.13C276.64,-590.13 205.36,-565.87 205.36,-565.87 199.68,-563.93 199.68,-560.07 205.36,-558.13 205.36,-558.13 276.64,-533.87 276.64,-533.87 282.32,-531.93 293.68,-531.93 299.36,-533.87 299.36,-533.87 370.64,-558.13 370.64,-558.13 376.32,-560.07 376.32,-563.93 370.64,-565.87 370.64,-565.87 299.36,-590.13 299.36,-590.13 293.68,-592.07 282.32,-592.07 276.64,-590.13"/>
+<text text-anchor="middle" x="288" y="-565.2" font-family="Helvetica,sans-Serif" font-size="11.00">Clima</text>
+<text text-anchor="middle" x="288" y="-553.2" font-family="Helvetica,sans-Serif" font-size="11.00">desfavorável?</text>
+</g>
+<g id="edge10" class="edge">
+<title>D1&#45;&gt;D2</title>
+<path fill="none" stroke="black" d="M365.06,-641.59C351.03,-627.28 333.16,-609.06 318.17,-593.77"/>
+<polygon fill="black" stroke="black" points="320.57,-591.21 311.07,-586.53 315.57,-596.12 320.57,-591.21"/>
+<text text-anchor="middle" x="352" y="-612" font-family="Helvetica,sans-Serif" font-size="10.00"> sim</text>
+</g>
+<g id="node14" class="node">
+<title>E2</title>
+<path fill="white" stroke="black" d="M462.5,-515C462.5,-515 355.5,-515 355.5,-515 349.5,-515 343.5,-509 343.5,-503 343.5,-503 343.5,-491 343.5,-491 343.5,-485 349.5,-479 355.5,-479 355.5,-479 462.5,-479 462.5,-479 468.5,-479 474.5,-485 474.5,-491 474.5,-491 474.5,-503 474.5,-503 474.5,-509 468.5,-515 462.5,-515"/>
+<text text-anchor="middle" x="409" y="-500.2" font-family="Helvetica,sans-Serif" font-size="11.00">Sugere os horários</text>
+<text text-anchor="middle" x="409" y="-488.2" font-family="Helvetica,sans-Serif" font-size="11.00">livres mais próximos</text>
+</g>
+<g id="edge11" class="edge">
+<title>D1&#45;&gt;E2</title>
+<path fill="none" stroke="black" d="M401.09,-638.19C406.17,-625.06 411.47,-609 414,-594 418.73,-565.95 416.2,-558.36 414,-530 413.88,-528.49 413.74,-526.95 413.57,-525.4"/>
+<polygon fill="black" stroke="black" points="417,-524.66 412.19,-515.21 410.06,-525.59 417,-524.66"/>
+<text text-anchor="middle" x="421" y="-612" font-family="Helvetica,sans-Serif" font-size="10.00"> não</text>
+</g>
+<g id="edge13" class="edge">
+<title>D2&#45;&gt;A2</title>
+<path fill="none" stroke="black" d="M261.76,-538.81C221.27,-504.56 143.88,-439.1 102.22,-403.87"/>
+<polygon fill="black" stroke="black" points="104.28,-401.03 94.39,-397.24 99.76,-406.37 104.28,-401.03"/>
+<text text-anchor="middle" x="183" y="-443.5" font-family="Helvetica,sans-Serif" font-size="10.00"> não</text>
+</g>
+<g id="node13" class="node">
+<title>E1</title>
+<path fill="white" stroke="black" d="M379.5,-464C379.5,-464 272.5,-464 272.5,-464 266.5,-464 260.5,-458 260.5,-452 260.5,-452 260.5,-440 260.5,-440 260.5,-434 266.5,-428 272.5,-428 272.5,-428 379.5,-428 379.5,-428 385.5,-428 391.5,-434 391.5,-440 391.5,-440 391.5,-452 391.5,-452 391.5,-458 385.5,-464 379.5,-464"/>
+<text text-anchor="middle" x="326" y="-449.2" font-family="Helvetica,sans-Serif" font-size="11.00">Alerta o pesquisador</text>
+<text text-anchor="middle" x="326" y="-437.2" font-family="Helvetica,sans-Serif" font-size="11.00">sobre o clima</text>
+</g>
+<g id="edge12" class="edge">
+<title>D2&#45;&gt;E1</title>
+<path fill="none" stroke="black" d="M297.3,-533.11C303.31,-515.07 311.1,-491.7 317.05,-473.86"/>
+<polygon fill="black" stroke="black" points="320.38,-474.92 320.22,-464.33 313.74,-472.71 320.38,-474.92"/>
+<text text-anchor="middle" x="325" y="-494.5" font-family="Helvetica,sans-Serif" font-size="10.00"> sim</text>
+</g>
+<g id="edge14" class="edge">
+<title>E1&#45;&gt;A2</title>
+<path fill="none" stroke="black" d="M298.47,-427.89C288.01,-422.06 275.77,-416.01 264,-412 224.78,-398.65 179.03,-390.73 142.26,-386.11"/>
+<polygon fill="black" stroke="black" points="142.49,-382.61 132.14,-384.89 141.65,-389.56 142.49,-382.61"/>
+</g>
+<g id="edge15" class="edge">
+<title>E2&#45;&gt;A2</title>
+<path fill="none" stroke="black" d="M365.36,-478.87C319.88,-461.25 246.39,-433.43 182,-412 169.08,-407.7 155.21,-403.38 141.85,-399.35"/>
+<polygon fill="black" stroke="black" points="142.82,-395.99 132.23,-396.48 140.81,-402.7 142.82,-395.99"/>
+</g>
+<g id="node16" class="node">
+<title>B4</title>
+<path fill="white" stroke="black" d="M335,-90C335,-90 219,-90 219,-90 213,-90 207,-84 207,-78 207,-78 207,-66 207,-66 207,-60 213,-54 219,-54 219,-54 335,-54 335,-54 341,-54 347,-60 347,-66 347,-66 347,-78 347,-78 347,-84 341,-90 335,-90"/>
+<text text-anchor="middle" x="277" y="-69.2" font-family="Helvetica,sans-Serif" font-size="11.00">Notifica o pesquisador</text>
+</g>
+<g id="edge20" class="edge">
+<title>B3&#45;&gt;B4</title>
+<path fill="none" stroke="black" d="M277,-120.92C277,-114.7 277,-107.5 277,-100.6"/>
+<polygon fill="black" stroke="black" points="280.5,-100.19 277,-90.19 273.5,-100.19 280.5,-100.19"/>
+</g>
+<g id="edge21" class="edge">
+<title>B4&#45;&gt;fim</title>
+<path fill="none" stroke="black" d="M277,-53.93C277,-47.15 277,-39.28 277,-32.21"/>
+<polygon fill="black" stroke="black" points="280.5,-32.02 277,-22.02 273.5,-32.02 280.5,-32.02"/>
+</g>
+<g id="edge8" class="edge">
+<title>C1&#45;&gt;J1</title>
+<path fill="none" stroke="black" d="M557.7,-765.96C544.07,-759.8 528.08,-753.3 513,-749 485.75,-741.22 453.41,-737.03 431.68,-734.92"/>
+<polygon fill="black" stroke="black" points="431.93,-731.43 421.65,-734.02 431.3,-738.4 431.93,-731.43"/>
+</g>
+</g>
+</svg>

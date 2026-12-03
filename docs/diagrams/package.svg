@@ -1,0 +1,129 @@
+<svg width="475pt" height="701pt"
+ viewBox="0.00 0.00 475.00 701.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 697)">
+<title>G</title>
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-697 471,-697 471,4 -4,4"/>
+<g id="clust1" class="cluster">
+<title>cluster_apres</title>
+<path fill="none" stroke="#666666" d="M21,-612C21,-612 105,-612 105,-612 111,-612 117,-618 117,-624 117,-624 117,-673 117,-673 117,-679 111,-685 105,-685 105,-685 21,-685 21,-685 15,-685 9,-679 9,-673 9,-673 9,-624 9,-624 9,-618 15,-612 21,-612"/>
+<text text-anchor="middle" x="63" y="-671.4" font-family="Helvetica,sans-Serif" font-size="12.00">Apresentação</text>
+</g>
+<g id="clust2" class="cluster">
+<title>cluster_aplic</title>
+<path fill="none" stroke="#666666" d="M20,-406C20,-406 106,-406 106,-406 112,-406 118,-412 118,-418 118,-418 118,-570 118,-570 118,-576 112,-582 106,-582 106,-582 20,-582 20,-582 14,-582 8,-576 8,-570 8,-570 8,-418 8,-418 8,-412 14,-406 20,-406"/>
+<text text-anchor="middle" x="63" y="-568.4" font-family="Helvetica,sans-Serif" font-size="12.00">Aplicação</text>
+</g>
+<g id="clust3" class="cluster">
+<title>cluster_dom</title>
+<path fill="none" stroke="#666666" d="M138,-121C138,-121 376,-121 376,-121 382,-121 388,-127 388,-133 388,-133 388,-467 388,-467 388,-473 382,-479 376,-479 376,-479 138,-479 138,-479 132,-479 126,-473 126,-467 126,-467 126,-133 126,-133 126,-127 132,-121 138,-121"/>
+<text text-anchor="middle" x="257" y="-465.4" font-family="Helvetica,sans-Serif" font-size="12.00">Domínio</text>
+</g>
+<g id="clust4" class="cluster">
+<title>cluster_infra</title>
+<path fill="none" stroke="#666666" d="M177,-8C177,-8 366,-8 366,-8 372,-8 378,-14 378,-20 378,-20 378,-69 378,-69 378,-75 372,-81 366,-81 366,-81 177,-81 177,-81 171,-81 165,-75 165,-69 165,-69 165,-20 165,-20 165,-14 171,-8 177,-8"/>
+<text text-anchor="middle" x="271.5" y="-67.4" font-family="Helvetica,sans-Serif" font-size="12.00">Infraestrutura</text>
+</g>
+<g id="node1" class="node">
+<title>apres</title>
+<polygon fill="#fff8e1" stroke="black" points="109,-656 106,-660 85,-660 82,-656 17,-656 17,-620 109,-620 109,-656"/>
+<text text-anchor="middle" x="63" y="-635.2" font-family="Helvetica,sans-Serif" font-size="11.00">Interface web</text>
+</g>
+<g id="node2" class="node">
+<title>ctrl</title>
+<polygon fill="#fff8e1" stroke="black" points="110,-553 107,-557 86,-557 83,-553 16,-553 16,-517 110,-517 110,-553"/>
+<text text-anchor="middle" x="63" y="-532.2" font-family="Helvetica,sans-Serif" font-size="11.00">Controladores</text>
+</g>
+<g id="edge1" class="edge">
+<title>apres&#45;&gt;ctrl</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M63,-619.87C63,-604.41 63,-581.42 63,-563.41"/>
+<polygon fill="black" stroke="black" points="63,-553.22 67.5,-563.22 63,-558.22 63,-563.22 63,-563.22 63,-563.22 63,-558.22 58.5,-563.22 63,-553.22 63,-553.22"/>
+</g>
+<g id="node3" class="node">
+<title>serv</title>
+<polygon fill="#fff8e1" stroke="black" points="105.5,-450 102.5,-454 81.5,-454 78.5,-450 42.5,-450 42.5,-414 105.5,-414 105.5,-450"/>
+<text text-anchor="middle" x="74" y="-429.2" font-family="Helvetica,sans-Serif" font-size="11.00">Serviços</text>
+</g>
+<g id="edge2" class="edge">
+<title>ctrl&#45;&gt;serv</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M64.87,-516.87C66.55,-501.41 69.05,-478.42 71.01,-460.41"/>
+<polygon fill="black" stroke="black" points="72.12,-450.22 75.52,-460.65 71.58,-455.19 71.04,-460.16 71.04,-460.16 71.04,-460.16 71.58,-455.19 66.57,-459.67 72.12,-450.22 72.12,-450.22"/>
+</g>
+<g id="node4" class="node">
+<title>res</title>
+<polygon fill="#fff8e1" stroke="black" points="285,-355 282,-359 261,-359 258,-355 217,-355 217,-319 285,-319 285,-355"/>
+<text text-anchor="middle" x="251" y="-334.2" font-family="Helvetica,sans-Serif" font-size="11.00">Reservas</text>
+</g>
+<g id="edge3" class="edge">
+<title>serv&#45;&gt;res</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M103.72,-413.88C107.14,-411.96 110.62,-410.02 117.01,-406.56"/>
+<polygon fill="black" stroke="black" points="126,-401.71 119.34,-410.41 121.6,-404.08 117.2,-406.45 117.2,-406.45 117.2,-406.45 121.6,-404.08 115.07,-402.49 126,-401.71 126,-401.71"/>
+</g>
+<g id="node5" class="node">
+<title>equip</title>
+<polygon fill="#fff8e1" stroke="black" points="379.5,-260 376.5,-264 355.5,-264 352.5,-260 284.5,-260 284.5,-224 379.5,-224 379.5,-260"/>
+<text text-anchor="middle" x="332" y="-239.2" font-family="Helvetica,sans-Serif" font-size="11.00">Equipamentos</text>
+</g>
+<g id="edge4" class="edge">
+<title>res&#45;&gt;equip</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M265.86,-318.94C278.22,-304.74 296.01,-284.32 310.03,-268.23"/>
+<polygon fill="black" stroke="black" points="316.96,-260.26 313.79,-270.76 313.68,-264.03 310.4,-267.81 310.4,-267.81 310.4,-267.81 313.68,-264.03 307,-264.85 316.96,-260.26 316.96,-260.26"/>
+</g>
+<g id="node6" class="node">
+<title>usu</title>
+<polygon fill="#fff8e1" stroke="black" points="261.5,-165 258.5,-169 237.5,-169 234.5,-165 196.5,-165 196.5,-129 261.5,-129 261.5,-165"/>
+<text text-anchor="middle" x="229" y="-144.2" font-family="Helvetica,sans-Serif" font-size="11.00">Usuários</text>
+</g>
+<g id="edge5" class="edge">
+<title>res&#45;&gt;usu</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M249.01,-318.98C245.18,-286.28 236.77,-214.41 232.17,-175.06"/>
+<polygon fill="black" stroke="black" points="231,-165.11 236.63,-174.52 231.58,-170.08 232.16,-175.04 232.16,-175.04 232.16,-175.04 231.58,-170.08 227.7,-175.57 231,-165.11 231,-165.11"/>
+</g>
+<g id="edge6" class="edge">
+<title>equip&#45;&gt;usu</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M313.11,-223.94C297.09,-209.48 273.93,-188.57 255.96,-172.35"/>
+<polygon fill="black" stroke="black" points="248.12,-165.26 258.56,-168.63 251.83,-168.62 255.54,-171.97 255.54,-171.97 255.54,-171.97 251.83,-168.62 252.53,-175.31 248.12,-165.26 248.12,-165.26"/>
+</g>
+<g id="node9" class="node">
+<title>pers</title>
+<polygon fill="#fff8e1" stroke="black" points="369.5,-52 366.5,-56 345.5,-56 342.5,-52 286.5,-52 286.5,-16 369.5,-16 369.5,-52"/>
+<text text-anchor="middle" x="328" y="-31.2" font-family="Helvetica,sans-Serif" font-size="11.00">Persistência</text>
+</g>
+<g id="edge9" class="edge">
+<title>equip&#45;&gt;pers</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M330.49,-110.88C330.34,-103.48 330.18,-96.14 330,-89 329.69,-76.62 329.17,-62.65 328.73,-52.02"/>
+<polygon fill="black" stroke="black" points="327,-111.07 330.69,-121 333.99,-110.94 327,-111.07"/>
+<text text-anchor="middle" x="399" y="-144.5" font-family="Helvetica,sans-Serif" font-size="10.00"> «implementa repositórios»</text>
+</g>
+<g id="node10" class="node">
+<title>integ</title>
+<polygon fill="#fff8e1" stroke="black" points="254.5,-52 251.5,-56 230.5,-56 227.5,-52 173.5,-52 173.5,-16 254.5,-16 254.5,-52"/>
+<text text-anchor="middle" x="214" y="-31.2" font-family="Helvetica,sans-Serif" font-size="11.00">Integrações</text>
+</g>
+<g id="edge10" class="edge">
+<title>usu&#45;&gt;integ</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M209.87,-120.05C206.22,-113.78 202.93,-106.89 201,-100 196.49,-83.93 201.26,-65.21 206.25,-52"/>
+<polygon fill="black" stroke="black" points="201.05,-118.6 211.37,-121 204.8,-112.69 201.05,-118.6"/>
+<text text-anchor="middle" x="263.5" y="-92" font-family="Helvetica,sans-Serif" font-size="10.00"> «implementa gateways»</text>
+</g>
+<g id="node7" class="node">
+<title>obs</title>
+<polygon fill="#fff8e1" stroke="black" points="295.5,-450 292.5,-454 271.5,-454 268.5,-450 206.5,-450 206.5,-414 295.5,-414 295.5,-450"/>
+<text text-anchor="middle" x="251" y="-429.2" font-family="Helvetica,sans-Serif" font-size="11.00">Observações</text>
+</g>
+<g id="edge7" class="edge">
+<title>obs&#45;&gt;res</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M251,-413.94C251,-400.39 251,-381.18 251,-365.47"/>
+<polygon fill="black" stroke="black" points="251,-355.26 255.5,-365.26 251,-360.26 251,-365.26 251,-365.26 251,-365.26 251,-360.26 246.5,-365.26 251,-355.26 251,-355.26"/>
+</g>
+<g id="node8" class="node">
+<title>notif</title>
+<polygon fill="#fff8e1" stroke="black" points="218,-260 215,-264 194,-264 191,-260 134,-260 134,-224 218,-224 218,-260"/>
+<text text-anchor="middle" x="176" y="-239.2" font-family="Helvetica,sans-Serif" font-size="11.00">Notificações</text>
+</g>
+<g id="edge8" class="edge">
+<title>notif&#45;&gt;usu</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M185.72,-223.94C193.67,-210 205.03,-190.07 214.12,-174.12"/>
+<polygon fill="black" stroke="black" points="219.16,-165.26 218.12,-176.18 216.69,-169.61 214.21,-173.95 214.21,-173.95 214.21,-173.95 216.69,-169.61 210.3,-171.72 219.16,-165.26 219.16,-165.26"/>
+</g>
+</g>
+</svg>
